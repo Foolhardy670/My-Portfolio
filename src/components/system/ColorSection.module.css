@@ -1,0 +1,169 @@
+.grid {
+  composes: cardGrid from './panel.module.css';
+}
+
+.card {
+  composes: panel from './panel.module.css';
+  overflow: hidden;
+}
+
+/* ---- Swatch ---- */
+.swatch {
+  /* Text on a swatch is ink unless the token's class below says otherwise. */
+  --sample: var(--ink-950);
+  --note: var(--ink-950);
+  position: relative;
+  height: 128px;
+  box-sizing: border-box;
+  padding: 16px 20px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.sample {
+  font-stretch: 125%;
+  font-weight: 700;
+  font-size: 34px;
+  color: var(--sample);
+}
+
+.note {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--note);
+}
+
+/*
+ * One class per token id (see colorTokens in content/system.ts). These
+ * must stay below .swatch: they override its two custom properties.
+ * The three inks are too close to the card to end cleanly, so they get a
+ * hairline along the bottom edge.
+ */
+.ink950 {
+  --sample: var(--bone);
+  --note: var(--ash);
+  background: var(--ink-950);
+  box-shadow: inset 0 -1px 0 var(--line-subtle);
+}
+
+.ink925 {
+  --sample: var(--bone);
+  --note: var(--ash);
+  background-color: var(--ink-925);
+  background-image: radial-gradient(var(--dot) 1px, transparent 1.3px);
+  background-size: var(--dot-size);
+  box-shadow: inset 0 -1px 0 var(--line-subtle);
+}
+
+.ink900 {
+  --sample: var(--bone);
+  --note: var(--ash);
+  background: var(--ink-900);
+  box-shadow: inset 0 -1px 0 var(--line-subtle);
+}
+
+.bone {
+  --note: var(--swatch-ink-1);
+  background: var(--bone);
+}
+
+.ash {
+  --note: var(--swatch-ink-2);
+  background: var(--ash);
+}
+
+.smoke {
+  background: var(--smoke);
+}
+
+.redline {
+  --sample: var(--on-accent);
+  --note: var(--on-accent);
+  background: var(--rl-accent);
+}
+
+.mint {
+  background: var(--mint);
+}
+
+/* ---- The line card: three hairlines in place of a flat swatch ---- */
+.lines {
+  position: relative;
+  height: 128px;
+  box-sizing: border-box;
+  padding: 16px 20px;
+  background: var(--ink-950);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+}
+
+.line {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rule {
+  flex: 1;
+  height: 1px;
+}
+
+/* One class per step id (see lineToken in content/system.ts). */
+.subtle {
+  background: var(--line-subtle);
+}
+
+.strong {
+  background: var(--line-strong);
+}
+
+.control {
+  background: var(--line-control);
+}
+
+.percent {
+  width: 52px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ash);
+}
+
+/* ---- Text under the swatch ---- */
+.body {
+  padding: 16px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.name {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.value {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ash);
+}
+
+.use {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ash);
+}
+
+.token {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--smoke);
+}

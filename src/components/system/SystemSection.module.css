@@ -1,0 +1,35 @@
+.section {
+  margin-top: 112px;
+}
+
+.header {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap; /* fluid below 1440: the intro drops under the title */
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 48px;
+}
+
+.title {
+  margin: 0;
+  font-stretch: 125%;
+  font-weight: 800;
+  /*
+   * 64px in the design. The middle term is 64 / 14.4, rounded up, so it lands
+   * on 64 at 1440. The floor is 34px, eased to 9.5vw on the narrowest phones
+   * so the longest title ("Components") still fits a 320px screen.
+   */
+  font-size: clamp(min(34px, 9.5vw), 4.45vw, 64px);
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+
+.intro {
+  margin: 0;
+  max-width: 480px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ash);
+}

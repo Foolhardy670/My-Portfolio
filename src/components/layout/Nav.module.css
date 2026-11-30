@@ -1,0 +1,120 @@
+.header {
+  position: relative;
+  z-index: 3;
+  border-bottom: 1px solid var(--line-nav);
+}
+
+.nav {
+  padding-top: 18px;
+  padding-bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+  flex-wrap: wrap;
+}
+
+/* The [KCS] mark. No hover state, as in the design. */
+.mark {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  text-decoration: none;
+  color: var(--bone);
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 2.6vw, 40px);
+  flex-wrap: wrap;
+}
+
+.link {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  text-decoration: none;
+  color: var(--ash);
+  font-size: 15px;
+  font-weight: 500;
+  /* Stays on under reduced motion, as in the design reference. */
+  transition: color var(--dur-fast);
+}
+
+.link:hover {
+  color: var(--bone);
+}
+
+.index {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--smoke);
+}
+
+/*
+ * Hit areas. The mark is 20px tall and the links 16px, well under the 44px
+ * minimum. These invisible layers extend what can be clicked without moving
+ * or resizing anything.
+ *
+ * The extensions are uneven on purpose. When the nav wraps on a phone the
+ * mark sits directly above the first link with a 16px gap between them,
+ * and the status row sits 16px below the links. So the mark grows mostly
+ * upward into the header padding, and the links mostly downward.
+ *
+ * The first link is the one under the mark, and what lies under it is the
+ * status text, which is not a control. It gives the mark 2px more room and
+ * takes them back below, so at 390 wide the two areas meet exactly instead
+ * of overlapping.
+ *
+ * Limit: below about 370px wide the four links wrap onto two rows that are
+ * 18px apart. Two 44px targets cannot fit in that, so their areas overlap
+ * and each link gets less. Fixing it needs more spacing, which is a design
+ * change.
+ */
+.mark::after,
+.link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+}
+
+.mark::after {
+  top: -18px;
+  bottom: -6px; /* 18 + 20 + 6 = 44 */
+}
+
+.link::after {
+  top: -12px;
+  bottom: -16px; /* 12 + 16 + 16 = 44 */
+}
+
+.link:first-child::after {
+  top: -10px;
+  bottom: -18px; /* 10 + 16 + 18 = 44 */
+}
+
+.aside {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ash);
+}

@@ -1,0 +1,74 @@
+/*
+ * Four across at 1440, fewer as the page narrows. The minimum is 250px and
+ * not 240: five 240px columns fit the 1296px sheet exactly, which would
+ * leave an empty fifth track in the grid.
+ */
+.grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+  gap: 24px;
+}
+
+.card {
+  composes: panel from './panel.module.css';
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* The duration cards pin the figure to the top and the text to the bottom. */
+.spread {
+  justify-content: space-between;
+}
+
+/* ---- The easing curve ---- */
+.axis {
+  stroke: var(--line-strong);
+}
+
+.curve {
+  stroke: var(--rl-accent);
+}
+
+.point {
+  fill: var(--bone);
+}
+
+/* ---- A duration ---- */
+.figure {
+  font-stretch: 125%;
+  font-weight: 800;
+  font-size: 56px;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.unit {
+  font-size: 20px;
+  color: var(--smoke);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.name {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.value {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ash);
+}
+
+.note {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ash);
+}

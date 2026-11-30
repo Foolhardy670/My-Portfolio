@@ -1,0 +1,95 @@
+/*
+ * Redline design tokens.
+ * Every frame colour on the site comes from this file. Values are copied
+ * from design-reference/*.html and inventoried in DESIGN_AUDIT.md (sections 5 to 8).
+ * Project-preview palettes are the one exception: they stay as literals
+ * inside src/components/previews.
+ */
+:root {
+  /* Inks (cool graphite) */
+  --ink-950: #0B0C0E;   /* ground */
+  --ink-925: #0E1013;   /* stage: media wells, with dot grid */
+  --ink-910: #101114;   /* principles band */
+  --ink-900: #121417;   /* surface: cards, panels */
+  --bezel:   #050506;   /* device frames */
+
+  /* Text (warm bone) */
+  --bone:  #EDEBE5;     /* primary text  16.4:1 on ink-950 */
+  --ash:   #A6A59E;     /* secondary      7.9:1 */
+  --smoke: #85847E;     /* labels/meta    5.2:1, never below 11px */
+  --white: #FFFFFF;     /* hover text only */
+
+  /* Signal + status */
+  --rl-accent: #FF5533; /* Redline. Overwritten at boot from ACCENT in src/config.ts */
+  --on-accent: #0B0C0E; /* text on Redline is always ink */
+  --mint: #5EE6B0;      /* status only: open to roles, live */
+
+  /* Redline and mint at alpha */
+  --accent-12:      color-mix(in srgb, var(--rl-accent) 12%, transparent);
+  --mint-line:      rgba(94,230,176,0.32);
+  --mint-pulse:     rgba(94,230,176,.55);
+  --mint-pulse-end: rgba(94,230,176,0);
+
+  /* Lines (bone at alpha) */
+  --line-nav:         rgba(237,235,229,0.08);
+  --line-subtle:      rgba(237,235,229,0.10);
+  --line-chip:        rgba(237,235,229,0.14);
+  --line-strong:      rgba(237,235,229,0.16);
+  --line-control-nav: rgba(237,235,229,0.2);   /* nav Résumé button only */
+  --line-control:     rgba(237,235,229,0.22);
+  --line-hover:       rgba(237,235,229,0.26);
+  --line-specimen:    rgba(237,235,229,0.45);  /* design-system radius specimens */
+
+  /* Fills (bone and ink at alpha) */
+  --guide-fill:  rgba(237,235,229,0.018);      /* column guides */
+  --guide-line:  rgba(237,235,229,0.045);
+  --monogram:    rgba(237,235,229,0.06);       /* KCS in the portrait placeholder */
+  --fill-08:     rgba(237,235,229,0.08);       /* chip on ink stage */
+  --fill-10:     rgba(237,235,229,0.1);        /* chip on tinted stage */
+  --dot:         rgba(237,235,229,0.1);        /* stage dot grid */
+  --dot-soft:    rgba(237,235,229,0.08);       /* portrait dot grid */
+  --chip-ink:    rgba(11,12,14,0.88);          /* chip on light stage */
+  --rim:         rgba(255,255,255,0.09);       /* bezel inner rim */
+
+  /* Design-system sheet only */
+  --swatch-ink-1: #3A3A36;       /* caption on the bone swatch */
+  --swatch-ink-2: #1E1E1C;       /* caption on the ash swatch */
+  --specimen-paper: #F3F1EC;     /* the blank artboard under the frame-label specimen */
+
+  /* Type */
+  --font-sans: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+
+  /* Layout */
+  --container-max: 1440px;
+  --gutter-page: clamp(20px, 4.5vw, 64px);
+  --section-pad: clamp(80px, 9vw, 128px);
+  --section-pad-end: clamp(64px, 7vw, 96px);   /* contact bottom */
+  --dot-size: 20px 20px;
+
+  /* Radius */
+  --r-2xs: 3px;         /* mini spec tags */
+  --r-xs: 4px;          /* tags, spec marks */
+  --r-focus: 8px;       /* focus ring on un-rounded links */
+  --r-sm: 10px;         /* inputs, small UI */
+  --r-stage: 16px;      /* annotation-kit stages */
+  --r-md: 20px;         /* stages, swatches */
+  --r-lg: 24px;         /* project cards */
+  --r-screen: 38px;     /* phone screen */
+  --r-bezel: 46px;      /* phone bezel */
+  --r-pill: 999px;      /* buttons, chips */
+
+  /* Elevation (device frames only) */
+  --lift:         0 40px 80px -30px rgba(0,0,0,0.85), inset 0 0 0 1px var(--rim);
+  --lift-deep:    0 40px 80px -30px rgba(0,0,0,0.9), inset 0 0 0 1px var(--rim);
+  --lift-sm:      0 24px 40px -18px rgba(0,0,0,0.95), inset 0 0 0 1px var(--rim);
+  --lift-sm-flat: 0 24px 40px -18px rgba(0,0,0,0.95);
+
+  /* Motion */
+  --ease: cubic-bezier(.2, .7, .1, 1);
+  --dur-fast: 240ms;    /* hover, press, colour changes */
+  --dur-mid: 400ms;     /* card border */
+  --dur-slow: 600ms;    /* media lift */
+  --dur-marquee: 52s;
+  --dur-pulse: 2.4s;
+}

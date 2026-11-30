@@ -1,0 +1,7 @@
+/* Three across at 1440, then two, then one. */
+.grid {
+  margin-top: 96px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr));
+  gap: 32px;
+}

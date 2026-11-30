@@ -1,0 +1,249 @@
+/* FitFuel's own palette. Literal on purpose: these are not Redline tokens. */
+
+.stage {
+  background: #CFF04A;
+}
+
+.window {
+  composes: window from './window.module.css';
+  background: #FAFAF5;
+  color: #131411;
+  box-shadow: 0 40px 80px -30px rgba(40,60,0,0.55), 0 0 0 1px rgba(19,20,17,0.08);
+}
+
+/* ---- Top bar ---- */
+.bar {
+  height: 48px;
+  box-sizing: border-box;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ECECE4;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.brandMark {
+  width: 16px;
+  height: 16px;
+  border-radius: 5px;
+  background: #131411;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brandDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 2px;
+  background: #CFF04A;
+}
+
+.tabs {
+  display: flex;
+  gap: 22px;
+  font-size: 12.5px;
+  color: #5C5E55;
+}
+
+.tab {
+  padding: 15px 0;
+}
+
+.tabActive {
+  color: #131411;
+  font-weight: 600;
+  box-shadow: inset 0 -2px 0 #131411;
+}
+
+.avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #131411;
+  color: #CFF04A;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 10px;
+}
+
+/* ---- Body ---- */
+.body {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 196px minmax(0, 1fr);
+  gap: 18px;
+}
+
+.ringCard {
+  border-radius: 16px;
+  background: #131411;
+  color: #FAFAF5;
+  padding: 16px 16px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.day {
+  align-self: flex-start;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #9EA08F;
+}
+
+.ring {
+  position: relative;
+  width: 128px;
+  height: 128px;
+}
+
+/* Turned a quarter back so the arc starts at twelve o'clock. */
+.ringSvg {
+  transform: rotate(-90deg);
+}
+
+.ringLabel {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.ringValue {
+  font-stretch: 125%;
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.ringUnit {
+  margin-top: 4px;
+  font-size: 10.5px;
+  color: #9EA08F;
+}
+
+.eaten {
+  font-size: 11.5px;
+  color: #C9CBBE;
+}
+
+.detail {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.detailHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.detailTitle {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.detailNote {
+  font-size: 11px;
+  color: #5C5E55;
+}
+
+.macro {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.macroHeader {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11.5px;
+}
+
+.macroAmount {
+  color: #5C5E55;
+}
+
+.macroTrack {
+  height: 6px;
+  border-radius: 3px;
+  background: #ECEDE5;
+}
+
+/* Width comes from the data, inline. */
+.macroFill {
+  height: 100%;
+  border-radius: 3px;
+  background: #131411;
+}
+
+.rule {
+  height: 1px;
+  background: #ECECE4;
+}
+
+.meal {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.swatch {
+  width: 34px;
+  height: 34px;
+  flex: none;
+  border-radius: 10px;
+}
+
+.swatchOat {
+  background: #F3E3C7;
+}
+
+.swatchLeaf {
+  background: #D9E8C4;
+}
+
+.swatchLilac {
+  background: #E6E1F5;
+}
+
+.mealText {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.mealName {
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.mealWhen {
+  font-size: 10.5px;
+  color: #5C5E55;
+}
+
+.mealKcal {
+  font-size: 12px;
+  font-weight: 600;
+}

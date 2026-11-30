@@ -1,0 +1,37 @@
+/* Shared by the design-system sections through `composes`. */
+
+/* The bordered ink-900 card every specimen group sits on. */
+.panel {
+  border: 1px solid var(--line-subtle);
+  border-radius: var(--r-md);
+  background: var(--ink-900);
+}
+
+/*
+ * A row of cards: three across at 1440 in the design. auto-fit with a
+ * 360px minimum gives the same three there (four would need 1512px, the
+ * sheet is 1296) and lets them fall to two, then one, as the page narrows.
+ */
+.cardGrid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr));
+  gap: 24px;
+}
+
+/* The small mono heading at the top of a card. */
+.cardTitle {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--smoke);
+}
+
+/* The small mono caption above a specimen. Its text is written in caps, not transformed. */
+.caption {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--smoke);
+}

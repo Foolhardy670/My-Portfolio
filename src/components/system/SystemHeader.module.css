@@ -1,0 +1,33 @@
+.strip {
+  display: flex;
+  flex-wrap: wrap; /* fluid below 1440: the date drops to a second line on a phone */
+  justify-content: space-between;
+  gap: 8px 24px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--smoke);
+}
+
+/* The mark as a link. No hover state, the same as the mark in the homepage nav. */
+.home {
+  position: relative;
+  color: inherit;
+  text-decoration: none;
+}
+
+/*
+ * The mark is about 41 by 16px. This invisible layer makes 44 by 44px of it
+ * clickable without moving anything. It reaches into the page padding above
+ * and the gap below, where there is nothing else to click.
+ */
+.home::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: max(100%, 44px);
+  height: 44px;
+  transform: translate(-50%, -50%);
+}

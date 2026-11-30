@@ -1,0 +1,14 @@
+.strip {
+  margin-top: 96px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line-subtle);
+  display: flex;
+  flex-wrap: wrap; /* fluid below 1440 */
+  justify-content: space-between;
+  gap: 8px 24px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--smoke);
+}

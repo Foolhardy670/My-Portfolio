@@ -1,0 +1,121 @@
+.card {
+  composes: card from './card.module.css';
+  position: relative;
+  margin-top: 64px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* ---- Text column ---- */
+.info {
+  flex: 1 1 380px;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: clamp(28px, 3.4vw, 48px);
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.index {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--rl-accent);
+}
+
+.summary {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.title {
+  margin: 0;
+  font-stretch: 125%;
+  font-weight: 800;
+  font-size: clamp(48px, 5.6vw, 80px);
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+}
+
+.lede {
+  margin: 0;
+  max-width: 30ch;
+  font-size: 22px;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: var(--bone);
+  text-wrap: pretty;
+}
+
+.description {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ash);
+  text-wrap: pretty;
+}
+
+.facts {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line-subtle);
+}
+
+.term {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--smoke);
+}
+
+.detail {
+  margin: 6px 0 0;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.actions {
+  margin-top: auto;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* ---- Stage ---- */
+.stage {
+  margin: 0;
+  flex: 1.5 1 560px;
+  min-width: 0;
+  position: relative;
+  box-sizing: border-box;
+  padding: 64px 32px 48px;
+  background-color: var(--ink-925);
+  background-image: radial-gradient(var(--dot) 1px, transparent 1.3px);
+  background-size: var(--dot-size);
+  border-left: 1px solid var(--line-nav);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 48px;
+}
+
+/* The second phone sits 48px lower than the first. */
+.lower {
+  margin-top: 48px;
+}

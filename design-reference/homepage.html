@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Christian Simpore — UI/UX Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0B0C0E}
+html{scroll-behavior:smooth}
+a{color:#EDEBE5}
+a:hover{color:#FFFFFF}
+.rl a:focus-visible{outline:2px solid #EDEBE5;outline-offset:4px;border-radius:8px}
+.rl-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.rl-btn{transition:transform .24s cubic-bezier(.2,.7,.1,1),background-color .24s,color .24s,border-color .24s}
+.rl-btn:hover{transform:translateY(-2px)}
+.rl-btn-primary:hover{background:#EDEBE5 !important;color:#0B0C0E !important}
+.rl-btn-ghost:hover{border-color:#EDEBE5 !important;color:#FFFFFF !important}
+.rl-navlink{transition:color .24s}
+.rl-navlink:hover{color:#EDEBE5 !important}
+.rl-textlink{transition:color .24s,border-color .24s}
+.rl-textlink:hover{color:#FFFFFF !important;border-color:#EDEBE5 !important}
+.rl-card{transition:border-color .4s}
+.rl-card:hover{border-color:rgba(237,235,229,.26) !important}
+.rl-lift{transition:transform .6s cubic-bezier(.2,.7,.1,1)}
+.rl-card:hover .rl-lift{transform:translateY(-8px)}
+.rl-marquee{animation:rl-marq 52s linear infinite}
+@keyframes rl-marq{to{transform:translateX(-50%)}}
+.rl-pulse{animation:rl-pulse 2.4s ease-out infinite}
+@keyframes rl-pulse{0%{box-shadow:0 0 0 0 rgba(94,230,176,.55)}100%{box-shadow:0 0 0 9px rgba(94,230,176,0)}}
+@media (prefers-reduced-motion: reduce){.rl-marquee,.rl-pulse{animation:none}.rl-btn,.rl-lift,.rl-card{transition:none}}
+@media (max-width: 760px){.rl-annot{display:none !important}}
+</style>
+</head>
+<body>
+
+
+<div class="rl" style="min-height: 100vh; background: #0B0C0E; color: #EDEBE5; font-family: 'Archivo', 'Helvetica Neue', Arial, sans-serif; overflow-x: clip; -webkit-font-smoothing: antialiased">
+
+<!-- ============ NAV ============ -->
+<header style="position: relative; z-index: 3; border-bottom: 1px solid rgba(237,235,229,0.08)">
+<nav aria-label="Primary" style="max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 18px clamp(20px,4.5vw,64px); display: flex; align-items: center; justify-content: space-between; gap: 16px 32px; flex-wrap: wrap">
+<a href="#top" aria-label="Christian Simpore, home" style="display: flex; align-items: center; gap: 2px; text-decoration: none; color: #EDEBE5; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 15px; font-weight: 500; letter-spacing: 0.06em">
+<span style="color: #FF5533">[</span><span>KCS</span><span style="color: #FF5533">]</span>
+</a>
+<div style="display: flex; align-items: center; gap: clamp(18px,2.6vw,40px); flex-wrap: wrap">
+<a href="#work" class="rl-navlink" style="display: flex; align-items: baseline; gap: 6px; text-decoration: none; color: #A6A59E; font-size: 15px; font-weight: 500"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; color: #85847E">01</span>Work</a>
+<a href="#principles" class="rl-navlink" style="display: flex; align-items: baseline; gap: 6px; text-decoration: none; color: #A6A59E; font-size: 15px; font-weight: 500"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; color: #85847E">02</span>Principles</a>
+<a href="#about" class="rl-navlink" style="display: flex; align-items: baseline; gap: 6px; text-decoration: none; color: #A6A59E; font-size: 15px; font-weight: 500"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; color: #85847E">03</span>About</a>
+<a href="#contact" class="rl-navlink" style="display: flex; align-items: baseline; gap: 6px; text-decoration: none; color: #A6A59E; font-size: 15px; font-weight: 500"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; color: #85847E">04</span>Contact</a>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap">
+<span style="display: inline-flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #A6A59E"><span class="rl-pulse" style="width: 7px; height: 7px; border-radius: 50%; background: #5EE6B0"></span>Open to UI/UX roles</span>
+<a href="https://christian-simpore.netlify.app/resume.pdf" class="rl-btn rl-btn-ghost" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.2); color: #EDEBE5; text-decoration: none; font-size: 14px; font-weight: 500">Résumé<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"></path><path d="M7 10l5 5 5-5"></path><path d="M5 20h14"></path></svg></a>
+</div>
+</nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="top" style="position: relative">
+<div style="position: relative; max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: clamp(40px,6vw,88px) clamp(20px,4.5vw,64px) clamp(56px,7vw,96px)">
+
+
+<div aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: clamp(20px,4.5vw,64px); right: clamp(20px,4.5vw,64px); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; pointer-events: none">
+<div style="background: rgba(237,235,229,0.018); border-left: 1px solid rgba(237,235,229,0.045); border-right: 1px solid rgba(237,235,229,0.045)"></div>
+<div style="background: rgba(237,235,229,0.018); border-left: 1px solid rgba(237,235,229,0.045); border-right: 1px solid rgba(237,235,229,0.045)"></div>
+<div style="background: rgba(237,235,229,0.018); border-left: 1px solid rgba(237,235,229,0.045); border-right: 1px solid rgba(237,235,229,0.045)"></div>
+<div style="background: rgba(237,235,229,0.018); border-left: 1px solid rgba(237,235,229,0.045); border-right: 1px solid rgba(237,235,229,0.045)"></div>
+<div style="background: rgba(237,235,229,0.018); border-left: 1px solid rgba(237,235,229,0.045); border-right: 1px solid rgba(237,235,229,0.045)"></div>
+<div style="background: rgba(237,235,229,0.018); border-left: 1px solid rgba(237,235,229,0.045); border-right: 1px solid rgba(237,235,229,0.045)"></div>
+<div style="background: rgba(237,235,229,0.018); border-left: 1px solid rgba(237,235,229,0.045); border-right: 1px solid rgba(237,235,229,0.045)"></div>
+<div style="background: rgba(237,235,229,0.018); border-left: 1px solid rgba(237,235,229,0.045); border-right: 1px solid rgba(237,235,229,0.045)"></div>
+<div style="background: rgba(237,235,229,0.018); border-left: 1px solid rgba(237,235,229,0.045); border-right: 1px solid rgba(237,235,229,0.045)"></div>
+<div style="background: rgba(237,235,229,0.018); border-left: 1px solid rgba(237,235,229,0.045); border-right: 1px solid rgba(237,235,229,0.045)"></div>
+<div style="background: rgba(237,235,229,0.018); border-left: 1px solid rgba(237,235,229,0.045); border-right: 1px solid rgba(237,235,229,0.045)"></div>
+<div style="background: rgba(237,235,229,0.018); border-left: 1px solid rgba(237,235,229,0.045); border-right: 1px solid rgba(237,235,229,0.045)"></div>
+</div>
+
+
+<div style="position: relative; display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #85847E">
+<span><span style="color: #FF5533">(00)</span> Portfolio — 2026</span>
+<span>UI/UX Designer · Front-end Engineer</span>
+<span>Salt Lake City, Utah</span>
+</div>
+
+<h1 style="position: relative; margin: clamp(36px,5vw,72px) 0 0; font-stretch: 125%; font-weight: 800; font-size: clamp(52px, 11.2vw, 164px); line-height: 0.86; letter-spacing: -0.045em; text-transform: uppercase; color: #EDEBE5">
+<span style="display: block"><span style="position: relative; display: inline-block">Christian<span aria-hidden="true" class="rl-annot" style="position: absolute; left: 100%; top: 0.07em; height: 0.69em; margin-left: 0.14em; display: flex; align-items: center; gap: 10px; font-stretch: 100%; letter-spacing: 0; text-transform: none"><span style="width: 9px; height: 100%; box-sizing: border-box; border-top: 1px solid #FF5533; border-bottom: 1px solid #FF5533; background: linear-gradient(#FF5533, #FF5533) center / 1px 100% no-repeat"></span><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; font-weight: 500; line-height: 1.2; letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; padding: 4px 7px; border-radius: 4px; background: #FF5533; color: #0B0C0E">Cap 0.70em</span></span></span></span>
+<span style="display: block"><span style="position: relative; display: inline-block">Simpore<span style="color: #FF5533">.</span><span aria-hidden="true" class="rl-annot" style="position: absolute; left: 0; right: 0.12em; top: 100%; margin-top: 14px; height: 9px; box-sizing: border-box; border-left: 1px solid #FF5533; border-right: 1px solid #FF5533; background: linear-gradient(#FF5533, #FF5533) center / 100% 1px no-repeat; font-stretch: 100%; letter-spacing: 0; text-transform: none"><span style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; font-weight: 500; line-height: 1.2; letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; padding: 4px 7px; border-radius: 4px; background: #FF5533; color: #0B0C0E">Archivo Expanded 800 · −4.5%</span></span><span aria-hidden="true" class="rl-annot" style="position: absolute; left: 100%; top: 0.46em; margin-left: 0.1em; display: flex; align-items: flex-start; gap: 2px; font-stretch: 100%; letter-spacing: 0; text-transform: none"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5l15.5 8.2-6.9 1.6-3.3 6.4L4 2.5z" style="fill: #FF5533" stroke="#0B0C0E" stroke-width="1.2" stroke-linejoin="round"></path></svg><span style="margin-top: 18px; font-family: 'Archivo', Arial, sans-serif; font-size: 13px; font-weight: 600; line-height: 1; white-space: nowrap; padding: 6px 9px; border-radius: 6px 6px 6px 2px; background: #FF5533; color: #0B0C0E">Christian</span></span></span></span>
+</h1>
+
+<div style="position: relative; margin-top: 96px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 40px 64px; align-items: end">
+
+<span aria-hidden="true" class="rl-annot" style="position: absolute; right: 0; top: -96px; height: 96px; display: flex; align-items: center; gap: 10px"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; font-weight: 500; line-height: 1.2; letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; padding: 4px 7px; border-radius: 4px; background: #FF5533; color: #0B0C0E">96 · s-9</span><span style="width: 9px; height: 100%; box-sizing: border-box; border-top: 1px solid #FF5533; border-bottom: 1px solid #FF5533; background: linear-gradient(#FF5533, #FF5533) center / 1px 100% no-repeat"></span></span>
+
+<p style="margin: 0; font-size: clamp(28px, 3.3vw, 46px); font-weight: 500; line-height: 1.1; letter-spacing: -0.025em; color: #EDEBE5; text-wrap: balance">I design interfaces people trust — <span style="color: #85847E">then I build them in code.</span></p>
+<div style="display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; max-width: 48ch; font-size: 18px; line-height: 1.6; color: #A6A59E; text-wrap: pretty">UI/UX designer and front-end engineer in Salt Lake City. I take products from first sketch to production — research, interaction design, design systems and the code that ships them.</p>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+<a href="#work" class="rl-btn rl-btn-primary" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; box-sizing: border-box; padding: 0 24px; border-radius: 999px; background: #FF5533; color: #0B0C0E; text-decoration: none; font-size: 16px; font-weight: 600">See selected work<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M19 12l-7 7-7-7"></path></svg></a>
+<a href="#contact" class="rl-btn rl-btn-ghost" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; box-sizing: border-box; padding: 0 24px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.22); color: #EDEBE5; text-decoration: none; font-size: 16px; font-weight: 500">Get in touch</a>
+</div>
+</div>
+</div>
+
+<div style="position: relative; margin-top: 72px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 0 24px; border-top: 1px solid rgba(237,235,229,0.1)">
+<div style="padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #85847E">Now</span><span style="font-size: 16px; line-height: 1.45">Designing &amp; shipping SLATE for iOS</span></div>
+<div style="padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #85847E">Education</span><span style="font-size: 16px; line-height: 1.45">B.S. Web &amp; User Experience, Weber State ’25</span></div>
+<div style="padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #85847E">Focus</span><span style="font-size: 16px; line-height: 1.45">Product design · Design systems · Accessibility</span></div>
+<div style="padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #85847E">Builds in</span><span style="font-size: 16px; line-height: 1.45">React · SwiftUI · Supabase</span></div>
+</div>
+
+</div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div aria-hidden="true" style="overflow: hidden; border-top: 1px solid rgba(237,235,229,0.1); border-bottom: 1px solid rgba(237,235,229,0.1); padding: 22px 0">
+<div class="rl-marquee" style="display: flex; width: max-content">
+<div style="display: flex; align-items: center; gap: 36px; padding-right: 36px; font-stretch: 125%; font-weight: 600; font-size: 26px; letter-spacing: -0.01em; text-transform: uppercase; white-space: nowrap">
+<span>Product design</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+<span style="color: #85847E">Interaction design</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+<span>Design systems</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+<span style="color: #85847E">UX research</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+<span>Prototyping</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+<span style="color: #85847E">Accessibility</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+<span>React</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+<span style="color: #85847E">SwiftUI</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+<span>Front-end engineering</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+</div>
+<div style="display: flex; align-items: center; gap: 36px; padding-right: 36px; font-stretch: 125%; font-weight: 600; font-size: 26px; letter-spacing: -0.01em; text-transform: uppercase; white-space: nowrap">
+<span>Product design</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+<span style="color: #85847E">Interaction design</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+<span>Design systems</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+<span style="color: #85847E">UX research</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+<span>Prototyping</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+<span style="color: #85847E">Accessibility</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+<span>React</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+<span style="color: #85847E">SwiftUI</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+<span>Front-end engineering</span><svg width="14" height="14" viewBox="0 0 14 14" style="flex: none"><path d="M7 0v14M0 7h14" style="stroke: #FF5533" stroke-width="1.5"></path></svg>
+</div>
+</div>
+</div>
+
+<!-- ============ WORK ============ -->
+<section id="work" style="position: relative; padding: clamp(80px,9vw,128px) 0">
+<div style="max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding-left: clamp(20px,4.5vw,64px); padding-right: clamp(20px,4.5vw,64px)">
+
+<div style="display: flex; align-items: center; gap: 12px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #85847E"><span style="color: #FF5533">(01)</span><span>Work</span><span aria-hidden="true" style="flex: 1; height: 1px; background: rgba(237,235,229,0.1)"></span><span>05 projects</span></div>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 48px">
+<h2 style="margin: 0; font-stretch: 125%; font-weight: 800; font-size: clamp(44px, 7.4vw, 108px); line-height: 0.88; letter-spacing: -0.045em; text-transform: uppercase"><span style="display: block">Selected</span><span style="display: block">work<span style="color: #FF5533">.</span></span></h2>
+<p style="margin: 0; max-width: 440px; font-size: 18px; line-height: 1.55; color: #A6A59E; text-wrap: pretty">Two apps live on the App Store and three full-stack builds — each a real problem, real code and an interface I can defend line by line.</p>
+</div>
+
+<!-- 01 SLATE — featured -->
+<article class="rl-card" style="position: relative; margin-top: 64px; display: flex; flex-wrap: wrap; border: 1px solid rgba(237,235,229,0.1); border-radius: 24px; background: #121417; overflow: hidden">
+<div style="flex: 1 1 380px; min-width: 0; box-sizing: border-box; padding: clamp(28px,3.4vw,48px); display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #FF5533">01 — Featured</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(94,230,176,0.32); font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #5EE6B0"><span class="rl-pulse" style="width: 6px; height: 6px; border-radius: 50%; background: #5EE6B0"></span>Live on the App Store</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-stretch: 125%; font-weight: 800; font-size: clamp(48px, 5.6vw, 80px); line-height: 0.9; letter-spacing: -0.04em">SLATE</h3>
+<p style="margin: 0; max-width: 30ch; font-size: 22px; line-height: 1.35; letter-spacing: -0.01em; color: #EDEBE5; text-wrap: pretty">A credit card payoff app where the bank is the villain — and you’re the hero.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A6A59E; text-wrap: pretty">I designed and built SLATE solo: research, brand, interface and code. Three original engines — True Cost, Cashback Illusion and Interest Reality — turn APR math into plain, shame-free decisions.</p>
+</div>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 24px; padding-top: 24px; border-top: 1px solid rgba(237,235,229,0.1)">
+<div><dt style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #85847E">Role</dt><dd style="margin: 6px 0 0; font-size: 15px; line-height: 1.45">Founder · Product designer · Sole engineer</dd></div>
+<div><dt style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #85847E">Platform</dt><dd style="margin: 6px 0 0; font-size: 15px; line-height: 1.45">iOS · SwiftUI</dd></div>
+<div><dt style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #85847E">Stack</dt><dd style="margin: 6px 0 0; font-size: 15px; line-height: 1.45">Supabase, Plaid, RevenueCat, Claude API</dd></div>
+<div><dt style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #85847E">Timeline</dt><dd style="margin: 6px 0 0; font-size: 15px; line-height: 1.45">2025 — now</dd></div>
+</dl>
+<div style="margin-top: auto; display: flex; gap: 12px; flex-wrap: wrap">
+<a href="https://withslate.co" target="_blank" rel="noopener" class="rl-btn rl-btn-primary" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #FF5533; color: #0B0C0E; text-decoration: none; font-size: 15px; font-weight: 600">Visit withslate.co<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></a>
+</div>
+</div>
+
+<figure style="margin: 0; flex: 1.5 1 560px; min-width: 0; position: relative; box-sizing: border-box; padding: 64px 32px 48px; background-color: #0E1013; background-image: radial-gradient(rgba(237,235,229,0.1) 1px, transparent 1.3px); background-size: 20px 20px; border-left: 1px solid rgba(237,235,229,0.08); display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 48px">
+<figcaption class="rl-sr">SLATE iOS screens: the True cost view showing what a balance really costs, and the Cashback check comparing rewards earned with interest paid.</figcaption>
+<span style="position: absolute; top: 18px; left: 18px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; background: rgba(237,235,229,0.08); color: #A6A59E">Shipped · iOS</span>
+
+<!-- Phone 1: True cost -->
+<div aria-hidden="true" style="position: relative; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; gap: 10px; align-items: center; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.04em; color: #A6A59E"><span style="color: #FF5533">◆</span><span>True cost</span><span style="color: #85847E">390 × 844</span></div>
+<div class="rl-lift" style="width: 276px; height: 580px; box-sizing: border-box; padding: 8px; border-radius: 46px; background: #050506; box-shadow: 0 40px 80px -30px rgba(0,0,0,0.85), inset 0 0 0 1px rgba(255,255,255,0.09)">
+<div style="position: relative; height: 100%; box-sizing: border-box; border-radius: 38px; background: #F3F1EC; color: #16171A; padding: 28px 20px 20px; display: flex; flex-direction: column; gap: 16px; overflow: hidden">
+
+<span class="rl-annot" style="position: absolute; left: 0; top: 188px; width: 20px; height: 9px; box-sizing: border-box; border-left: 1px solid #FF5533; border-right: 1px solid #FF5533; background: linear-gradient(#FF5533, #FF5533) center / 100% 1px no-repeat"><span style="position: absolute; left: 50%; bottom: 12px; transform: translateX(-50%); font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; font-weight: 500; line-height: 1.2; padding: 2px 4px; border-radius: 3px; background: #FF5533; color: #0B0C0E">20</span></span>
+
+<div style="display: flex; justify-content: space-between; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 600">Everyday card</span><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; letter-spacing: 0.06em; color: #5D5E63">•• 2031</span></div>
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; letter-spacing: 0.04em; padding: 5px 8px; border-radius: 999px; background: #E5E2DA; color: #16171A">24.99% APR</span>
+</div>
+<div style="position: relative; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #5D5E63">Balance</span>
+<span style="font-stretch: 125%; font-weight: 700; font-size: 34px; letter-spacing: -0.03em; line-height: 1">$4,812.40</span>
+
+<span class="rl-annot" style="position: absolute; left: -6px; right: 22px; top: 14px; bottom: -6px; border: 1px dashed #FF5533; border-radius: 6px"><span style="position: absolute; right: -1px; bottom: -10px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; font-weight: 500; line-height: 1.2; white-space: nowrap; padding: 2px 5px; border-radius: 3px; background: #FF5533; color: #0B0C0E">34 / 700 / −3%</span></span>
+
+</div>
+<div style="border-radius: 20px; background: #16171A; color: #F3F1EC; padding: 16px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #A9A9A3">The true cost</span>
+<span style="font-size: 13px; line-height: 1.35; color: #D6D4CD">Paying $150 a month, the bank keeps</span>
+<span style="font-stretch: 125%; font-weight: 700; font-size: 30px; letter-spacing: -0.03em; line-height: 1.05; color: #FFB547">$3,213</span>
+<span style="font-size: 12px; color: #A9A9A3">in interest over 4 yrs 6 mo</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; font-size: 12px"><span style="color: #5D5E63">Try paying</span><span style="font-weight: 600">$300 / mo</span></div>
+<div style="position: relative; height: 4px; border-radius: 2px; background: #DCD8CF">
+<div style="position: absolute; left: 0; top: 0; bottom: 0; width: 58%; border-radius: 2px; background: #16171A"></div>
+<div style="position: absolute; left: 58%; top: 50%; width: 20px; height: 20px; margin: -10px 0 0 -10px; border-radius: 50%; background: #FFFFFF; box-shadow: 0 2px 6px rgba(0,0,0,0.2), 0 0 0 1px rgba(0,0,0,0.08)"></div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<div style="border-radius: 14px; background: #E8E5DE; padding: 12px; display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; letter-spacing: 0.08em; text-transform: uppercase; color: #5D5E63">You keep</span><span style="font-stretch: 125%; font-weight: 700; font-size: 20px; letter-spacing: -0.02em; color: #0F6B53">$2,109</span></div>
+<div style="border-radius: 14px; background: #E8E5DE; padding: 12px; display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; letter-spacing: 0.08em; text-transform: uppercase; color: #5D5E63">Debt-free</span><span style="font-stretch: 125%; font-weight: 700; font-size: 20px; letter-spacing: -0.02em; color: #16171A">Jul 2028</span></div>
+</div>
+<div style="position: relative; margin-top: auto">
+<span style="display: flex; align-items: center; justify-content: center; height: 48px; border-radius: 14px; background: #16171A; color: #F3F1EC; font-size: 14px; font-weight: 600">Build my payoff plan</span>
+
+<span class="rl-annot" style="position: absolute; inset: -5px; border: 1px dashed #FF5533; border-radius: 18px"><span style="position: absolute; left: 12px; top: -9px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; font-weight: 500; line-height: 1.2; white-space: nowrap; padding: 2px 5px; border-radius: 3px; background: #FF5533; color: #0B0C0E">Hit 48 · AAA 15.9:1</span></span>
+
+</div>
+</div>
+</div>
+</div>
+
+<!-- Phone 2: Cashback check -->
+<div aria-hidden="true" style="position: relative; display: flex; flex-direction: column; gap: 14px; margin-top: 48px">
+<div style="display: flex; gap: 10px; align-items: center; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.04em; color: #A6A59E"><span style="color: #FF5533">◆</span><span>Cashback check</span><span style="color: #85847E">390 × 844</span></div>
+<div class="rl-lift" style="width: 276px; height: 580px; box-sizing: border-box; padding: 8px; border-radius: 46px; background: #050506; box-shadow: 0 40px 80px -30px rgba(0,0,0,0.85), inset 0 0 0 1px rgba(255,255,255,0.09)">
+<div style="height: 100%; box-sizing: border-box; border-radius: 38px; background: #F3F1EC; color: #16171A; padding: 28px 20px 16px; display: flex; flex-direction: column; gap: 16px; overflow: hidden">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #5D5E63">Last 12 months</span>
+<span style="font-stretch: 125%; font-weight: 700; font-size: 24px; letter-spacing: -0.025em; line-height: 1.05">Cashback check</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 16px; border-radius: 20px; background: #FFFFFF; box-shadow: 0 0 0 1px rgba(22,23,26,0.06)">
+<div style="display: flex; flex-direction: column; gap: 7px">
+<div style="display: flex; justify-content: space-between; font-size: 12px"><span style="color: #5D5E63">Rewards earned</span><span style="font-weight: 600; color: #0F6B53">+$86</span></div>
+<div style="height: 10px; border-radius: 5px; background: #EFECE6"><div style="width: 21%; height: 100%; border-radius: 5px; background: #1E8A6C"></div></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 7px">
+<div style="display: flex; justify-content: space-between; font-size: 12px"><span style="color: #5D5E63">Interest paid</span><span style="font-weight: 600; color: #16171A">−$412</span></div>
+<div style="height: 10px; border-radius: 5px; background: #EFECE6"><div style="width: 100%; height: 100%; border-radius: 5px; background: #D9772B"></div></div>
+</div>
+</div>
+<div style="padding: 16px; border-radius: 20px; background: #16171A; color: #F3F1EC; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #A9A9A3">Net result</span>
+<span style="font-stretch: 125%; font-weight: 700; font-size: 32px; letter-spacing: -0.03em; line-height: 1; color: #FFB547">−$326</span>
+<span style="font-size: 12.5px; line-height: 1.45; color: #D6D4CD">Your rewards aren’t rewards yet. Pay the balance down first — the math flips at $0.</span>
+</div>
+<div style="display: flex; gap: 10px; align-items: flex-start; font-size: 11.5px; line-height: 1.45; color: #5D5E63">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16171A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 1px"><path d="M12 3l7 3v6c0 4.2-3 7.6-7 9-4-1.4-7-4.8-7-9V6l7-3z"></path><path d="M9 12l2 2 4-4"></path></svg>
+<span>Not your fault. Cards are designed to make carrying a balance feel normal.</span>
+</div>
+<div style="margin-top: auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding-top: 10px; border-top: 1px solid #E2DED6">
+<span style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 9.5px; font-weight: 600; color: #16171A"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9H4z"></path></svg>Home</span>
+<span style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 9.5px; color: #5D5E63"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19l5-6 4 3 7-9"></path></svg>Plan</span>
+<span style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 9.5px; color: #5D5E63"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v10H9l-4 4z"></path></svg>Coach</span>
+<span style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 9.5px; color: #5D5E63"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg>You</span>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</article>
+
+<!-- 02–05 grid -->
+<div style="margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(560px, 100%), 1fr)); gap: 24px">
+
+<!-- 02 FitFuel -->
+<article class="rl-card" style="display: flex; flex-direction: column; border: 1px solid rgba(237,235,229,0.1); border-radius: 24px; background: #121417; overflow: hidden">
+<figure style="margin: 0; position: relative; height: 400px; overflow: hidden; background: #CFF04A">
+<figcaption class="rl-sr">FitFuel dashboard: a daily calorie ring, macro progress bars and a list of today’s meals.</figcaption>
+<span style="position: absolute; z-index: 2; top: 16px; left: 16px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; background: rgba(11,12,14,0.88); color: #EDEBE5">UI refresh · 2026</span>
+<div aria-hidden="true" class="rl-lift" style="position: absolute; left: 48px; top: 60px; width: 600px; height: 400px; border-radius: 18px; background: #FAFAF5; color: #131411; box-shadow: 0 40px 80px -30px rgba(40,60,0,0.55), 0 0 0 1px rgba(19,20,17,0.08); overflow: hidden">
+<div style="height: 48px; box-sizing: border-box; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #ECECE4">
+<div style="display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px"><span style="width: 16px; height: 16px; border-radius: 5px; background: #131411; display: inline-flex; align-items: center; justify-content: center"><span style="width: 6px; height: 6px; border-radius: 2px; background: #CFF04A"></span></span>FitFuel</div>
+<div style="display: flex; gap: 22px; font-size: 12.5px; color: #5C5E55"><span style="padding: 15px 0; color: #131411; font-weight: 600; box-shadow: inset 0 -2px 0 #131411">Today</span><span style="padding: 15px 0">Meals</span><span style="padding: 15px 0">Progress</span></div>
+<span style="width: 28px; height: 28px; border-radius: 50%; background: #131411; color: #CFF04A; display: inline-flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px">CS</span>
+</div>
+<div style="padding: 20px; display: grid; grid-template-columns: 196px minmax(0, 1fr); gap: 18px">
+<div style="border-radius: 16px; background: #131411; color: #FAFAF5; padding: 16px 16px 18px; display: flex; flex-direction: column; align-items: center; gap: 12px">
+<span style="align-self: flex-start; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #9EA08F">Thursday</span>
+<div style="position: relative; width: 128px; height: 128px">
+<svg width="128" height="128" viewBox="0 0 120 120" style="transform: rotate(-90deg)"><circle cx="60" cy="60" r="50" fill="none" stroke="#2A2C26" stroke-width="11"></circle><circle cx="60" cy="60" r="50" fill="none" stroke="#CFF04A" stroke-width="11" stroke-linecap="round" stroke-dasharray="242 314"></circle></svg>
+<div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center"><span style="font-stretch: 125%; font-weight: 700; font-size: 28px; letter-spacing: -0.03em; line-height: 1">560</span><span style="margin-top: 4px; font-size: 10.5px; color: #9EA08F">kcal left</span></div>
+</div>
+<span style="font-size: 11.5px; color: #C9CBBE">1,840 of 2,400 eaten</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 13px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-weight: 700; font-size: 14px">Macros</span><span style="font-size: 11px; color: #5C5E55">On track</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="display: flex; justify-content: space-between; font-size: 11.5px"><span>Protein</span><span style="color: #5C5E55">128 / 160 g</span></div><div style="height: 6px; border-radius: 3px; background: #ECEDE5"><div style="width: 80%; height: 100%; border-radius: 3px; background: #131411"></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="display: flex; justify-content: space-between; font-size: 11.5px"><span>Carbs</span><span style="color: #5C5E55">190 / 260 g</span></div><div style="height: 6px; border-radius: 3px; background: #ECEDE5"><div style="width: 73%; height: 100%; border-radius: 3px; background: #131411"></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="display: flex; justify-content: space-between; font-size: 11.5px"><span>Fat</span><span style="color: #5C5E55">52 / 80 g</span></div><div style="height: 6px; border-radius: 3px; background: #ECEDE5"><div style="width: 65%; height: 100%; border-radius: 3px; background: #131411"></div></div></div>
+<div style="height: 1px; background: #ECECE4"></div>
+<div style="display: flex; align-items: center; gap: 10px"><span style="width: 34px; height: 34px; flex: none; border-radius: 10px; background: #F3E3C7"></span><div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12.5px; font-weight: 600">Greek yogurt bowl</span><span style="font-size: 10.5px; color: #5C5E55">Breakfast · 7:40 AM</span></div><span style="font-size: 12px; font-weight: 600">420</span></div>
+<div style="display: flex; align-items: center; gap: 10px"><span style="width: 34px; height: 34px; flex: none; border-radius: 10px; background: #D9E8C4"></span><div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12.5px; font-weight: 600">Chicken rice bowl</span><span style="font-size: 10.5px; color: #5C5E55">Lunch · 12:15 PM</span></div><span style="font-size: 12px; font-weight: 600">690</span></div>
+<div style="display: flex; align-items: center; gap: 10px"><span style="width: 34px; height: 34px; flex: none; border-radius: 10px; background: #E6E1F5"></span><div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12.5px; font-weight: 600">Protein shake</span><span style="font-size: 10.5px; color: #5C5E55">Snack · 3:30 PM</span></div><span style="font-size: 12px; font-weight: 600">230</span></div>
+</div>
+</div>
+</div>
+</figure>
+<div style="padding: 28px 32px 32px; display: flex; flex-direction: column; gap: 16px; flex: 1">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase"><span style="color: #FF5533">02</span><span style="color: #85847E">Web app · React</span></div>
+<h3 style="margin: 0; font-stretch: 125%; font-weight: 800; font-size: 40px; line-height: 0.95; letter-spacing: -0.035em">FitFuel</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A6A59E; text-wrap: pretty">A nutrition and fitness tracker that reads like a training partner, not a calorie cop — daily targets, macros and meals at a glance.</p>
+<div style="margin-top: auto; padding-top: 16px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; border-top: 1px solid rgba(237,235,229,0.1)">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11.5px; letter-spacing: 0.04em; color: #85847E">React · JavaScript · Sass · HTML/CSS</span>
+<a href="https://github.com/Foolhardy670/fitfuel" target="_blank" rel="noopener" class="rl-textlink" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #EDEBE5; text-decoration: none; font-size: 15px; font-weight: 500; border-bottom: 1px solid transparent">GitHub<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></a>
+</div>
+</div>
+</article>
+
+<!-- 03 Budget Tracker -->
+<article class="rl-card" style="display: flex; flex-direction: column; border: 1px solid rgba(237,235,229,0.1); border-radius: 24px; background: #121417; overflow: hidden">
+<figure style="margin: 0; position: relative; height: 400px; overflow: hidden; background: #0F1730">
+<figcaption class="rl-sr">Budget Tracker dashboard: monthly income, spending and net totals, a six-month income versus spending chart and spending by category.</figcaption>
+<span style="position: absolute; z-index: 2; top: 16px; left: 16px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; background: rgba(232,236,248,0.12); color: #E8ECF8">UI refresh · 2026</span>
+<div aria-hidden="true" class="rl-lift" style="position: absolute; left: 48px; top: 60px; width: 600px; height: 400px; border-radius: 18px; background: #151F3D; color: #E8ECF8; box-shadow: 0 40px 80px -30px rgba(0,0,0,0.7), 0 0 0 1px rgba(232,236,248,0.1); overflow: hidden">
+<div style="padding: 18px 20px; display: flex; justify-content: space-between; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 3px"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #9AA6C8">Overview</span><span style="font-weight: 700; font-size: 16px">November 2026</span></div>
+<span style="padding: 8px 12px; border-radius: 8px; background: #5EE6B0; color: #0B1A14; font-size: 12px; font-weight: 600">+ Add transaction</span>
+</div>
+<div style="padding: 0 20px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+<div style="border: 1px solid rgba(232,236,248,0.1); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 10.5px; color: #9AA6C8">Income</span><span style="font-stretch: 125%; font-weight: 700; font-size: 20px; letter-spacing: -0.02em">$4,620</span></div>
+<div style="border: 1px solid rgba(232,236,248,0.1); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 10.5px; color: #9AA6C8">Spent</span><span style="font-stretch: 125%; font-weight: 700; font-size: 20px; letter-spacing: -0.02em">$3,380</span></div>
+<div style="border: 1px solid rgba(94,230,176,0.3); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; background: rgba(94,230,176,0.06)"><span style="font-size: 10.5px; color: #9AA6C8">Net</span><span style="font-stretch: 125%; font-weight: 700; font-size: 20px; letter-spacing: -0.02em; color: #5EE6B0">+$1,240</span></div>
+</div>
+<div style="padding: 14px 20px; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 14px">
+<div style="border-radius: 12px; background: #111A33; padding: 14px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center; font-size: 11.5px"><span style="font-weight: 600">Income vs. spending</span><span style="display: flex; gap: 10px; color: #9AA6C8; font-size: 10px"><span style="display: inline-flex; align-items: center; gap: 4px"><span style="width: 6px; height: 6px; border-radius: 2px; background: #5EE6B0"></span>In</span><span style="display: inline-flex; align-items: center; gap: 4px"><span style="width: 6px; height: 6px; border-radius: 2px; background: #7C8DB5"></span>Out</span></span></div>
+<div style="height: 120px; display: flex; align-items: flex-end; justify-content: space-between; gap: 8px">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 6px"><div style="display: flex; align-items: flex-end; gap: 3px; height: 104px"><span style="width: 9px; height: 84px; border-radius: 3px; background: #5EE6B0"></span><span style="width: 9px; height: 70px; border-radius: 3px; background: #7C8DB5"></span></div><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; color: #9AA6C8">Jun</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 6px"><div style="display: flex; align-items: flex-end; gap: 3px; height: 104px"><span style="width: 9px; height: 80px; border-radius: 3px; background: #5EE6B0"></span><span style="width: 9px; height: 66px; border-radius: 3px; background: #7C8DB5"></span></div><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; color: #9AA6C8">Jul</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 6px"><div style="display: flex; align-items: flex-end; gap: 3px; height: 104px"><span style="width: 9px; height: 90px; border-radius: 3px; background: #5EE6B0"></span><span style="width: 9px; height: 82px; border-radius: 3px; background: #7C8DB5"></span></div><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; color: #9AA6C8">Aug</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 6px"><div style="display: flex; align-items: flex-end; gap: 3px; height: 104px"><span style="width: 9px; height: 86px; border-radius: 3px; background: #5EE6B0"></span><span style="width: 9px; height: 62px; border-radius: 3px; background: #7C8DB5"></span></div><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; color: #9AA6C8">Sep</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 6px"><div style="display: flex; align-items: flex-end; gap: 3px; height: 104px"><span style="width: 9px; height: 94px; border-radius: 3px; background: #5EE6B0"></span><span style="width: 9px; height: 76px; border-radius: 3px; background: #7C8DB5"></span></div><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; color: #9AA6C8">Oct</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 6px"><div style="display: flex; align-items: flex-end; gap: 3px; height: 104px"><span style="width: 9px; height: 100px; border-radius: 3px; background: #5EE6B0"></span><span style="width: 9px; height: 73px; border-radius: 3px; background: #7C8DB5"></span></div><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; color: #E8ECF8">Nov</span></div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; padding-top: 4px">
+<span style="font-size: 11.5px; font-weight: 600">By category</span>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="display: flex; justify-content: space-between; font-size: 11.5px"><span>Rent</span><span style="color: #9AA6C8">$1,150</span></div><div style="height: 4px; border-radius: 2px; background: rgba(232,236,248,0.1)"><div style="width: 92%; height: 100%; border-radius: 2px; background: #8EA2FF"></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="display: flex; justify-content: space-between; font-size: 11.5px"><span>Groceries</span><span style="color: #9AA6C8">$412</span></div><div style="height: 4px; border-radius: 2px; background: rgba(232,236,248,0.1)"><div style="width: 62%; height: 100%; border-radius: 2px; background: #5EE6B0"></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="display: flex; justify-content: space-between; font-size: 11.5px"><span>Dining out</span><span style="color: #9AA6C8">$240</span></div><div style="height: 4px; border-radius: 2px; background: rgba(232,236,248,0.1)"><div style="width: 48%; height: 100%; border-radius: 2px; background: #FFB86B"></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="display: flex; justify-content: space-between; font-size: 11.5px"><span>Transport</span><span style="color: #9AA6C8">$186</span></div><div style="height: 4px; border-radius: 2px; background: rgba(232,236,248,0.1)"><div style="width: 37%; height: 100%; border-radius: 2px; background: #C792EA"></div></div></div>
+</div>
+</div>
+</div>
+</figure>
+<div style="padding: 28px 32px 32px; display: flex; flex-direction: column; gap: 16px; flex: 1">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase"><span style="color: #FF5533">03</span><span style="color: #85847E">Web app · Django</span></div>
+<h3 style="margin: 0; font-stretch: 125%; font-weight: 800; font-size: 40px; line-height: 0.95; letter-spacing: -0.035em">Budget Tracker</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A6A59E; text-wrap: pretty">A personal finance app for logging income and expenses, sorting every transaction into a category and seeing the month at a glance.</p>
+<div style="margin-top: auto; padding-top: 16px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; border-top: 1px solid rgba(237,235,229,0.1)">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11.5px; letter-spacing: 0.04em; color: #85847E">Python · Django · HTML/CSS</span>
+<a href="https://github.com/Foolhardy670/budget_tracker" target="_blank" rel="noopener" class="rl-textlink" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #EDEBE5; text-decoration: none; font-size: 15px; font-weight: 500; border-bottom: 1px solid transparent">GitHub<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></a>
+</div>
+</div>
+</article>
+
+<!-- 04 Task Manager -->
+<article class="rl-card" style="display: flex; flex-direction: column; border: 1px solid rgba(237,235,229,0.1); border-radius: 24px; background: #121417; overflow: hidden">
+<figure style="margin: 0; position: relative; height: 400px; overflow: hidden; background: #E9E6F2">
+<figcaption class="rl-sr">Task Manager board with To do, In progress and Done columns of task cards, each tagged by area.</figcaption>
+<span style="position: absolute; z-index: 2; top: 16px; left: 16px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; background: rgba(11,12,14,0.88); color: #EDEBE5">UI refresh · 2026</span>
+<div aria-hidden="true" class="rl-lift" style="position: absolute; left: 48px; top: 60px; width: 600px; height: 400px; border-radius: 18px; background: #FFFFFF; color: #1B1A22; box-shadow: 0 40px 80px -30px rgba(40,30,90,0.4), 0 0 0 1px rgba(27,26,34,0.08); overflow: hidden">
+<div style="padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #EEEDF3">
+<div style="display: flex; align-items: baseline; gap: 10px"><span style="font-weight: 700; font-size: 15px">Sprint board</span><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; color: #6B6878">9 tasks · 2 done</span></div>
+<div style="display: flex; align-items: center; gap: 12px">
+<div style="display: flex"><span style="width: 24px; height: 24px; border-radius: 50%; border: 2px solid #FFFFFF; background: #5B4BFF; color: #FFFFFF; display: inline-flex; align-items: center; justify-content: center; font-size: 9px; font-weight: 600">CS</span><span style="width: 24px; height: 24px; margin-left: -8px; border-radius: 50%; border: 2px solid #FFFFFF; background: #FFB86B; color: #3A2200; display: inline-flex; align-items: center; justify-content: center; font-size: 9px; font-weight: 600">AL</span><span style="width: 24px; height: 24px; margin-left: -8px; border-radius: 50%; border: 2px solid #FFFFFF; background: #ECEAF4; color: #4A4757; display: inline-flex; align-items: center; justify-content: center; font-size: 9px; font-weight: 600">+2</span></div>
+<span style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 8px; background: #5B4BFF; color: #FFFFFF; font-size: 12px; font-weight: 600"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>New task</span>
+</div>
+</div>
+<div style="padding: 16px 20px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+<div style="border-radius: 12px; background: #F6F5FA; padding: 10px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 2px 2px 4px"><span style="font-size: 12px; font-weight: 600">To do</span><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; color: #6B6878">3</span></div>
+<div style="background: #FFFFFF; border: 1px solid #E6E4EE; border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 12px; font-weight: 500; line-height: 1.35">Empty state for a brand-new board</span><span style="align-self: flex-start; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; padding: 3px 6px; border-radius: 4px; background: #EDE9FF; color: #4B3BD6">UX</span></div>
+<div style="background: #FFFFFF; border: 1px solid #E6E4EE; border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 12px; font-weight: 500; line-height: 1.35">Validate the new-task form</span><span style="align-self: flex-start; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; padding: 3px 6px; border-radius: 4px; background: #E3F4EC; color: #17734F">Front-end</span></div>
+<div style="background: #FFFFFF; border: 1px solid #E6E4EE; border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 12px; font-weight: 500; line-height: 1.35">Rate-limit write endpoints</span><span style="align-self: flex-start; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; padding: 3px 6px; border-radius: 4px; background: #FFF0E0; color: #9A4D00">API</span></div>
+</div>
+<div style="border-radius: 12px; background: #F6F5FA; padding: 10px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 2px 2px 4px"><span style="font-size: 12px; font-weight: 600">In progress</span><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; color: #6B6878">2</span></div>
+<div style="background: #FFFFFF; border: 1px solid #C9C2FF; box-shadow: 0 6px 16px -8px rgba(91,75,255,0.45); border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 12px; font-weight: 500; line-height: 1.35">Optimistic update when editing a task</span><div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; padding: 3px 6px; border-radius: 4px; background: #E3F4EC; color: #17734F">Front-end</span><span style="width: 18px; height: 18px; border-radius: 50%; background: #5B4BFF; color: #FFFFFF; display: inline-flex; align-items: center; justify-content: center; font-size: 7.5px; font-weight: 600">CS</span></div></div>
+<div style="background: #FFFFFF; border: 1px solid #E6E4EE; border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; font-weight: 500; line-height: 1.35">PATCH /tasks/:id</span><span style="align-self: flex-start; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; padding: 3px 6px; border-radius: 4px; background: #FFF0E0; color: #9A4D00">API</span></div>
+</div>
+<div style="border-radius: 12px; background: #F6F5FA; padding: 10px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 2px 2px 4px"><span style="font-size: 12px; font-weight: 600">Done</span><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; color: #6B6878">2</span></div>
+<div style="background: #FFFFFF; border: 1px solid #E6E4EE; border-radius: 10px; padding: 10px; display: flex; align-items: flex-start; gap: 8px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#17734F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 1px"><path d="M5 12l5 5 9-10"></path></svg><span style="font-size: 12px; line-height: 1.35; color: #6B6878">MongoDB task schema</span></div>
+<div style="background: #FFFFFF; border: 1px solid #E6E4EE; border-radius: 10px; padding: 10px; display: flex; align-items: flex-start; gap: 8px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#17734F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 1px"><path d="M5 12l5 5 9-10"></path></svg><span style="font-size: 12px; line-height: 1.35; color: #6B6878">Create-task modal</span></div>
+</div>
+</div>
+</div>
+</figure>
+<div style="padding: 28px 32px 32px; display: flex; flex-direction: column; gap: 16px; flex: 1">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase"><span style="color: #FF5533">04</span><span style="color: #85847E">Full-stack · MERN</span></div>
+<h3 style="margin: 0; font-stretch: 125%; font-weight: 800; font-size: 40px; line-height: 0.95; letter-spacing: -0.035em">Task Manager</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A6A59E; text-wrap: pretty">A full-stack CRUD app for creating, editing and closing out tasks — designed so the everyday actions take one click and never lose your place.</p>
+<div style="margin-top: auto; padding-top: 16px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; border-top: 1px solid rgba(237,235,229,0.1)">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11.5px; letter-spacing: 0.04em; color: #85847E">React · Node · Express · MongoDB</span>
+<a href="https://github.com/Foolhardy670/mycrudapp" target="_blank" rel="noopener" class="rl-textlink" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #EDEBE5; text-decoration: none; font-size: 15px; font-weight: 500; border-bottom: 1px solid transparent">GitHub<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></a>
+</div>
+</div>
+</article>
+
+<!-- 05 Lumin -->
+<article class="rl-card" style="display: flex; flex-direction: column; border: 1px solid rgba(237,235,229,0.1); border-radius: 24px; background: #121417; overflow: hidden">
+<figure style="margin: 0; position: relative; height: 400px; overflow: hidden; background-color: #14162A; background-image: radial-gradient(rgba(233,201,139,0.12) 1px, transparent 1.3px); background-size: 20px 20px">
+<figcaption class="rl-sr">Lumin on iPhone: the Today screen with a morning verse and the four daily moments — Morning Anchor, Midday, Evening Reflection and Night — shown without streaks or counts.</figcaption>
+<span style="position: absolute; z-index: 2; top: 16px; left: 16px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; background: rgba(237,235,229,0.1); color: #EDEBE5">Shipped · iOS</span>
+
+<span aria-hidden="true" class="rl-annot" style="position: absolute; left: calc(50% + 140px); top: 150px; display: flex; align-items: center; gap: 0"><span style="width: 28px; height: 1px; background: #FF5533"></span><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; font-weight: 500; line-height: 1.35; letter-spacing: 0.04em; padding: 5px 8px; border-radius: 4px; background: #FF5533; color: #0B0C0E">No streaks, no counts<br>— by design</span></span>
+
+<div aria-hidden="true" class="rl-lift" style="position: absolute; left: 50%; top: 52px; width: 264px; height: 560px; margin-left: -132px; box-sizing: border-box; padding: 8px; border-radius: 46px; background: #050506; box-shadow: 0 40px 80px -30px rgba(0,0,0,0.9), inset 0 0 0 1px rgba(255,255,255,0.09)">
+<div style="height: 100%; box-sizing: border-box; border-radius: 38px; padding: 28px 18px 14px; background: #1E2036; color: #F1EDE4; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 20px; font-weight: 600; letter-spacing: -0.01em">Today</span><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; letter-spacing: 0.08em; text-transform: uppercase; color: #B9B6CC">Sunday morning</span></div>
+<div style="border-radius: 22px; padding: 18px 16px; background: #282B47; box-shadow: inset 0 0 0 1px rgba(241,237,228,0.06); display: flex; flex-direction: column; gap: 10px">
+<span style="display: flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9.5px; letter-spacing: 0.08em; text-transform: uppercase; color: #E9C98B"><span style="width: 6px; height: 6px; border-radius: 50%; background: #E9C98B; box-shadow: 0 0 10px 2px rgba(233,201,139,0.45)"></span>01 · Morning Anchor</span>
+<span style="font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif; font-size: 23px; line-height: 1.2; letter-spacing: -0.01em; color: #F1EDE4">“Be still, and know that I am God.”</span>
+<span style="font-size: 11.5px; color: #B9B6CC">Psalm 46:10 · carry it into the day</span>
+</div>
+<div style="display: flex; flex-direction: column">
+<div style="display: flex; align-items: center; gap: 12px; padding: 11px 2px; border-top: 1px solid rgba(241,237,228,0.08)"><span style="width: 16px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; color: #9D9AB5">02</span><div style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 600">Midday</span><span style="font-size: 11px; color: #B9B6CC">A thirty-second pause</span></div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B9B6CC" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 11px 2px; border-top: 1px solid rgba(241,237,228,0.08)"><span style="width: 16px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; color: #9D9AB5">03</span><div style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 600">Evening Reflection</span><span style="font-size: 11px; color: #B9B6CC">Look back, without a score</span></div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B9B6CC" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M7 18a5 5 0 0 1 10 0M12 4v4M5 10l1.5 1.5M19 10l-1.5 1.5"></path></svg></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 11px 2px; border-top: 1px solid rgba(241,237,228,0.08)"><span style="width: 16px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; color: #9D9AB5">04</span><div style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 600">Night</span><span style="font-size: 11px; color: #B9B6CC">Rest. Nothing asked.</span></div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B9B6CC" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg></div>
+</div>
+<div style="margin-top: auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding-top: 10px; border-top: 1px solid rgba(241,237,228,0.08)">
+<span style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 9.5px; font-weight: 600; color: #F1EDE4"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M7 18a5 5 0 0 1 10 0M12 6v4"></path></svg>Today</span>
+<span style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 9.5px; color: #9D9AB5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4h12v17M3 21h18"></path><path d="M14.5 12.5h.01"></path></svg>Prayer</span>
+<span style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 9.5px; color: #9D9AB5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M15.5 8.5l-2 5-5 2 2-5z"></path></svg>Explore</span>
+<span style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 9.5px; color: #9D9AB5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg>You</span>
+</div>
+</div>
+</div>
+</figure>
+<div style="padding: 28px 32px 32px; display: flex; flex-direction: column; gap: 16px; flex: 1">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase"><span style="color: #FF5533">05</span><span style="color: #85847E">iOS app · React Native</span></div>
+<h3 style="margin: 0; font-stretch: 125%; font-weight: 800; font-size: 40px; line-height: 0.95; letter-spacing: -0.035em">Lumin</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A6A59E; text-wrap: pretty">A quiet devotional app — four daily moments, a private prayer space and the full Bible. No streaks, no counts, nothing measured, so it’s easy to come back to, even after months away.</p>
+<div style="margin-top: auto; padding-top: 16px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; border-top: 1px solid rgba(237,235,229,0.1)">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11.5px; letter-spacing: 0.04em; color: #85847E">React Native · Expo · Supabase · RevenueCat</span>
+<a href="https://www.meetlumin.app/" target="_blank" rel="noopener" class="rl-textlink" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #EDEBE5; text-decoration: none; font-size: 15px; font-weight: 500; border-bottom: 1px solid transparent">meetlumin.app<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></a>
+</div>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- ============ PRINCIPLES ============ -->
+<section id="principles" style="position: relative; padding: clamp(80px,9vw,128px) 0; background: #101114; border-top: 1px solid rgba(237,235,229,0.08); border-bottom: 1px solid rgba(237,235,229,0.08)">
+<div style="max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding-left: clamp(20px,4.5vw,64px); padding-right: clamp(20px,4.5vw,64px)">
+<div style="display: flex; align-items: center; gap: 12px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #85847E"><span style="color: #FF5533">(02)</span><span>Principles</span><span aria-hidden="true" style="flex: 1; height: 1px; background: rgba(237,235,229,0.1)"></span><span>4 rules</span></div>
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 48px">
+<h2 style="margin: 0; font-stretch: 125%; font-weight: 800; font-size: clamp(44px, 7.4vw, 108px); line-height: 0.88; letter-spacing: -0.045em; text-transform: uppercase">How I work<span style="color: #FF5533">.</span></h2>
+<p style="margin: 0; max-width: 420px; font-size: 18px; line-height: 1.55; color: #A6A59E; text-wrap: pretty">Four rules I design by — most of them learned shipping a money app to people carrying real debt.</p>
+</div>
+<div style="margin-top: 64px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 48px 32px">
+<div style="position: relative; padding-top: 28px; border-top: 1px solid rgba(237,235,229,0.16); display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="position: absolute; top: -7px; left: -7px; width: 13px; height: 13px; background: linear-gradient(#FF5533, #FF5533) center / 1px 100% no-repeat, linear-gradient(#FF5533, #FF5533) center / 100% 1px no-repeat"></span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #FF5533">P/01</span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 600; line-height: 1.15; letter-spacing: -0.02em">Shame-free by default</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A6A59E; text-wrap: pretty">People open money and health apps on their worst days. Tone, defaults and empty states should never make them feel small.</p>
+</div>
+<div style="position: relative; padding-top: 28px; border-top: 1px solid rgba(237,235,229,0.16); display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="position: absolute; top: -7px; left: -7px; width: 13px; height: 13px; background: linear-gradient(#FF5533, #FF5533) center / 1px 100% no-repeat, linear-gradient(#FF5533, #FF5533) center / 100% 1px no-repeat"></span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #FF5533">P/02</span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 600; line-height: 1.15; letter-spacing: -0.02em">Clarity over cleverness</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A6A59E; text-wrap: pretty">If a screen needs a tooltip to explain itself, I redraw it. Plain words, honest numbers and one obvious next step.</p>
+</div>
+<div style="position: relative; padding-top: 28px; border-top: 1px solid rgba(237,235,229,0.16); display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="position: absolute; top: -7px; left: -7px; width: 13px; height: 13px; background: linear-gradient(#FF5533, #FF5533) center / 1px 100% no-repeat, linear-gradient(#FF5533, #FF5533) center / 100% 1px no-repeat"></span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #FF5533">P/03</span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 600; line-height: 1.15; letter-spacing: -0.02em">Accessible as drawn</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A6A59E; text-wrap: pretty">Contrast, hit targets, focus order and screen-reader labels belong to the first pass — not the cleanup sprint.</p>
+</div>
+<div style="position: relative; padding-top: 28px; border-top: 1px solid rgba(237,235,229,0.16); display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="position: absolute; top: -7px; left: -7px; width: 13px; height: 13px; background: linear-gradient(#FF5533, #FF5533) center / 1px 100% no-repeat, linear-gradient(#FF5533, #FF5533) center / 100% 1px no-repeat"></span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #FF5533">P/04</span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 600; line-height: 1.15; letter-spacing: -0.02em">Design it, then ship it</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A6A59E; text-wrap: pretty">I prototype in real code, so what gets approved is what users get — down to the pixel, the edge case and the loading state.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" style="position: relative; padding: clamp(80px,9vw,128px) 0">
+<div style="max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding-left: clamp(20px,4.5vw,64px); padding-right: clamp(20px,4.5vw,64px)">
+<div style="display: flex; align-items: center; gap: 12px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #85847E"><span style="color: #FF5533">(03)</span><span>About</span><span aria-hidden="true" style="flex: 1; height: 1px; background: rgba(237,235,229,0.1)"></span><span>Toolkit &amp; education</span></div>
+<div style="margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 48px 64px; align-items: start">
+
+<figure style="margin: 0; position: relative; aspect-ratio: 4 / 5; box-sizing: border-box; border-radius: 20px; border: 1px solid rgba(237,235,229,0.1); background-color: #121417; background-image: radial-gradient(rgba(237,235,229,0.08) 1px, transparent 1.3px); background-size: 20px 20px; display: flex; align-items: center; justify-content: center; overflow: hidden">
+<span aria-hidden="true" style="font-stretch: 125%; font-weight: 800; font-size: clamp(96px, 12vw, 180px); letter-spacing: -0.06em; line-height: 1; color: rgba(237,235,229,0.06)">KCS</span>
+<span aria-hidden="true" style="position: absolute; top: 20px; left: 20px; width: 13px; height: 13px; background: linear-gradient(#FF5533, #FF5533) center / 1px 100% no-repeat, linear-gradient(#FF5533, #FF5533) center / 100% 1px no-repeat"></span>
+<span aria-hidden="true" style="position: absolute; top: 20px; right: 20px; width: 13px; height: 13px; background: linear-gradient(#FF5533, #FF5533) center / 1px 100% no-repeat, linear-gradient(#FF5533, #FF5533) center / 100% 1px no-repeat"></span>
+<span aria-hidden="true" style="position: absolute; bottom: 20px; left: 20px; width: 13px; height: 13px; background: linear-gradient(#FF5533, #FF5533) center / 1px 100% no-repeat, linear-gradient(#FF5533, #FF5533) center / 100% 1px no-repeat"></span>
+<span aria-hidden="true" style="position: absolute; bottom: 20px; right: 20px; width: 13px; height: 13px; background: linear-gradient(#FF5533, #FF5533) center / 1px 100% no-repeat, linear-gradient(#FF5533, #FF5533) center / 100% 1px no-repeat"></span>
+<figcaption style="position: absolute; left: 44px; right: 44px; bottom: 18px; display: flex; justify-content: space-between; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #85847E"><span>[ Portrait ]</span><span>4 : 5</span></figcaption>
+</figure>
+
+<div style="display: flex; flex-direction: column; gap: 40px">
+<h2 style="margin: 0; font-stretch: 125%; font-weight: 800; font-size: clamp(40px, 5.4vw, 80px); line-height: 0.9; letter-spacing: -0.045em; text-transform: uppercase"><span style="display: block">A designer</span><span style="display: block">who ships<span style="color: #FF5533">.</span></span></h2>
+<div style="display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 22px; line-height: 1.45; letter-spacing: -0.01em; color: #EDEBE5; text-wrap: pretty">I’m Christian Simpore — a UI/UX designer who writes the code too.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #A6A59E; text-wrap: pretty">I studied Web &amp; User Experience at Weber State University, then founded Slate Financial and built SLATE end to end: the research, the brand, the interface, the SwiftUI app, the backend and the App Store launch.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #A6A59E; text-wrap: pretty">I’m drawn to products people feel anxious about — money, health, time — where the job is to make the next step feel obvious and safe. I’m looking for a product team that sweats the details and ships.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #85847E">Design</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">UX research</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">Information architecture</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">Interaction design</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">Prototyping</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">Design systems</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">Accessibility (WCAG)</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">Brand &amp; visual design</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">UX writing</span>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #85847E">Build</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">HTML &amp; CSS</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">JavaScript</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">React</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">SwiftUI</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">Sass</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">Bootstrap</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">Node &amp; Express</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">Python &amp; Django</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">SQL &amp; Postgres</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">MongoDB</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.14); font-size: 14px">Supabase</span>
+</div>
+</div>
+<div style="padding-top: 24px; border-top: 1px solid rgba(237,235,229,0.1); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 16px 32px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #85847E">Education</span>
+<span style="font-size: 20px; font-weight: 600; letter-spacing: -0.01em">Weber State University</span>
+<span style="font-size: 15px; line-height: 1.5; color: #A6A59E">B.S. Web &amp; User Experience — Full Stack Web Development</span>
+</div>
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.06em; color: #A6A59E; padding-top: 22px">Fall 2025 · Ogden, UT</span>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" style="position: relative; padding: clamp(80px,9vw,128px) 0 clamp(64px,7vw,96px); border-top: 1px solid rgba(237,235,229,0.08)">
+<div style="max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding-left: clamp(20px,4.5vw,64px); padding-right: clamp(20px,4.5vw,64px)">
+<div style="display: flex; align-items: center; gap: 12px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #85847E"><span style="color: #FF5533">(04)</span><span>Contact</span><span aria-hidden="true" style="flex: 1; height: 1px; background: rgba(237,235,229,0.1)"></span><span>Say hello</span></div>
+<h2 style="margin: 40px 0 0; font-stretch: 125%; font-weight: 800; font-size: clamp(44px, 8vw, 116px); line-height: 0.88; letter-spacing: -0.045em; text-transform: uppercase; text-wrap: balance">Let’s build something people <span style="color: #FF5533">trust.</span></h2>
+<div style="margin-top: 56px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 32px">
+<a href="mailto:konteysimpore@gmail.com" class="rl-textlink" style="display: inline-flex; align-items: center; gap: 16px; padding-bottom: 10px; border-bottom: 2px solid #FF5533; color: #EDEBE5; text-decoration: none; font-size: clamp(22px, 3vw, 40px); font-weight: 500; letter-spacing: -0.02em">konteysimpore@gmail.com<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></a>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+<a href="https://www.linkedin.com/in/christian-simpore-b7b38025b/" target="_blank" rel="noopener" class="rl-btn rl-btn-ghost" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.22); color: #EDEBE5; text-decoration: none; font-size: 15px; font-weight: 500">LinkedIn<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></a>
+<a href="https://github.com/Foolhardy670" target="_blank" rel="noopener" class="rl-btn rl-btn-ghost" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; border: 1px solid rgba(237,235,229,0.22); color: #EDEBE5; text-decoration: none; font-size: 15px; font-weight: 500">GitHub<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></a>
+<a href="https://christian-simpore.netlify.app/resume.pdf" class="rl-btn rl-btn-primary" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #FF5533; color: #0B0C0E; text-decoration: none; font-size: 15px; font-weight: 600">Download résumé<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"></path><path d="M7 10l5 5 5-5"></path><path d="M5 20h14"></path></svg></a>
+</div>
+</div>
+<p style="margin: 40px 0 0; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: #85847E">Open to UI/UX, product design and front-end roles · Salt Lake City, Utah</p>
+</div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer style="border-top: 1px solid rgba(237,235,229,0.08)">
+<div style="max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 24px clamp(20px,4.5vw,64px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 32px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11.5px; letter-spacing: 0.06em; text-transform: uppercase; color: #85847E">
+<span>© 2026 Christian Simpore</span>
+<span>Designed &amp; built in the Redline system</span>
+<span>Set in Archivo &amp; JetBrains Mono</span>
+<a href="#top" class="rl-navlink" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #A6A59E; text-decoration: none">Back to top<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"></path><path d="M5 12l7-7 7 7"></path></svg></a>
+</div>
+</footer>
+
+</div>
+
+
+</body>
+</html>

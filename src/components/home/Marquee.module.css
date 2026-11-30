@@ -1,0 +1,37 @@
+.marquee {
+  overflow: hidden;
+  border-top: 1px solid var(--line-subtle);
+  border-bottom: 1px solid var(--line-subtle);
+  padding: 22px 0;
+}
+
+.track {
+  display: flex;
+  width: max-content;
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  /* Equal to the gap, so the two groups join with the same spacing as the words. */
+  padding-right: 36px;
+  font-stretch: 125%;
+  font-weight: 600;
+  font-size: 26px;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.muted {
+  color: var(--smoke);
+}
+
+.cross {
+  flex: none;
+}
+
+.cross path {
+  stroke: var(--rl-accent);
+}

@@ -1,0 +1,23 @@
+.label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: var(--ash);
+}
+
+.sm {
+  gap: 8px;
+  font-size: 10.5px;
+  letter-spacing: normal;
+}
+
+.glyph {
+  color: var(--rl-accent);
+}
+
+.dimensions {
+  color: var(--smoke);
+}

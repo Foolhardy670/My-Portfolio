@@ -1,0 +1,22 @@
+/*
+ * The project card shell, shared by the featured card and the grid cards
+ * through `composes`. The element also carries the global `rl-card` class,
+ * which is what makes the preview inside it rise on hover (see base.css).
+ */
+.card {
+  border: 1px solid var(--line-subtle);
+  border-radius: var(--r-lg);
+  background: var(--ink-900);
+  overflow: hidden;
+  transition: border-color var(--dur-mid);
+}
+
+.card:hover {
+  border-color: var(--line-hover);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+}

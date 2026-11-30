@@ -1,0 +1,16 @@
+/*
+ * A desktop app window on a project stage. Shared by the three web-app
+ * previews through `composes`.
+ *
+ * It is 600×400, set 48px in and 60px down inside a 400px-tall stage, so it
+ * runs off the right and bottom edges on purpose. The stage clips it.
+ */
+.window {
+  position: absolute;
+  left: 48px;
+  top: 60px;
+  width: 600px;
+  height: 400px;
+  border-radius: 18px;
+  overflow: hidden;
+}

@@ -1,0 +1,42 @@
+.heading {
+  margin-top: 32px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px 48px;
+}
+
+.title {
+  margin: 0;
+  font-stretch: 125%;
+  font-weight: 800;
+  font-size: clamp(44px, 7.4vw, 108px);
+  line-height: 0.88;
+  letter-spacing: -0.045em;
+  text-transform: uppercase;
+}
+
+.line {
+  display: block;
+}
+
+.period {
+  color: var(--rl-accent);
+}
+
+.intro {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ash);
+  text-wrap: pretty;
+}
+
+.intro440 {
+  max-width: 440px;
+}
+
+.intro420 {
+  max-width: 420px;
+}

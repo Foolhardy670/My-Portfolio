@@ -1,0 +1,17 @@
+.guides {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--gutter-page);
+  right: var(--gutter-page);
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 24px;
+  pointer-events: none;
+}
+
+.column {
+  background: var(--guide-fill);
+  border-left: 1px solid var(--guide-line);
+  border-right: 1px solid var(--guide-line);
+}

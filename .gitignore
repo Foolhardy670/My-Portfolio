@@ -1,23 +1,22 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
 # dependencies
 /node_modules
-/.pnp
-.pnp.js
 
-# testing
-/coverage
+# build output
+/dist
 
-# production
-/build
+# visual-diff output (npm run compare)
+/compare-output
+/test-results
+/playwright-report
+
+# design handoff bundle (the reference files live in /design-reference)
+/portfolio-build-handoff
+/portfolio-build-handoff.zip
 
 # misc
 .DS_Store
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+.env
+.env.*
+!.env.example
+*.local
+*.log

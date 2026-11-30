@@ -1,0 +1,8 @@
+.box {
+  position: absolute;
+  border: 1px dashed var(--rl-accent);
+}
+
+.tag {
+  position: absolute;
+}

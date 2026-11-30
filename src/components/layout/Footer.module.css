@@ -1,0 +1,60 @@
+.footer {
+  border-top: 1px solid var(--line-nav);
+}
+
+.inner {
+  padding-top: 24px;
+  padding-bottom: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 32px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--smoke);
+}
+
+/*
+ * The credit line is plain text in the design. Here it links to /system.
+ * It keeps the same Smoke at rest so the footer looks unchanged, and
+ * brightens on hover like "Back to top".
+ */
+.system {
+  position: relative;
+  color: var(--smoke);
+  text-decoration: none;
+  transition: color var(--dur-fast);
+}
+
+.system:hover {
+  color: var(--bone);
+}
+
+/* The line is about 15px tall. This invisible layer makes 44px of it clickable. */
+.system::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 44px;
+  transform: translateY(-50%);
+}
+
+.top {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  color: var(--ash);
+  text-decoration: none;
+  /* Stays on under reduced motion, as in the design reference. */
+  transition: color var(--dur-fast);
+}
+
+.top:hover {
+  color: var(--bone);
+}

@@ -1,0 +1,102 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  border-radius: var(--r-pill);
+  text-decoration: none;
+  /* Only the lift uses the house curve. Colour changes use the default ease. */
+  transition:
+    transform var(--dur-fast) var(--ease),
+    background-color var(--dur-fast),
+    color var(--dur-fast),
+    border-color var(--dur-fast);
+}
+
+/* Sizes */
+.sm {
+  min-height: 44px;
+  padding: 0 18px;
+  font-size: 14px;
+}
+
+.md {
+  min-height: 48px;
+  padding: 0 20px;
+  font-size: 15px;
+}
+
+.lg {
+  min-height: 52px;
+  padding: 0 24px;
+  font-size: 16px;
+}
+
+.gap8 {
+  gap: 8px;
+}
+
+.gap10 {
+  gap: 10px;
+}
+
+/* Variants */
+.primary {
+  background: var(--rl-accent);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+
+.ghost {
+  border: 1px solid var(--line-control);
+  color: var(--bone);
+  font-weight: 500;
+}
+
+/* The nav Résumé button is the only small ghost, and its border is 20%, not 22%. */
+.ghost.sm {
+  border-color: var(--line-control-nav);
+}
+
+/* A real <button> needs its browser defaults cleared. */
+.native {
+  font-family: inherit;
+}
+
+.native.primary {
+  border: 0;
+}
+
+.native.ghost {
+  background: transparent;
+}
+
+/* Hover: rise 2px. Primary turns bone, ghost brightens. */
+.button:not(.pinned):hover,
+.isHover {
+  transform: translateY(-2px);
+}
+
+.primary:not(.pinned):hover,
+.primary.isHover {
+  background: var(--bone);
+  color: var(--ink-950);
+}
+
+.ghost:not(.pinned):hover,
+.ghost.isHover {
+  border-color: var(--bone);
+  color: var(--white);
+}
+
+/* Design-system specimen: the focus ring drawn as a static shadow, on an ink-900 panel. */
+.isFocus {
+  box-shadow:
+    0 0 0 4px var(--ink-900),
+    0 0 0 6px var(--bone);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+}

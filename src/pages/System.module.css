@@ -1,0 +1,11 @@
+/*
+ * The sheet is a fixed 1440 canvas with 72px of padding in the design.
+ * Here it is the same 1440 container, fluid below that: 5vw is exactly
+ * 72px at 1440, so the padding matches there and eases down to phone width.
+ */
+.page {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: clamp(24px, 5vw, 72px) clamp(20px, 5vw, 72px);
+}

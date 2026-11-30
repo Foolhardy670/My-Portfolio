@@ -1,0 +1,180 @@
+.grid {
+  composes: cardGrid from './panel.module.css';
+}
+
+.card {
+  composes: panel from './panel.module.css';
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cardTitle {
+  composes: cardTitle from './panel.module.css';
+}
+
+/* ---- Spacing: a tighter stack, with extra room under its title ---- */
+.spacing {
+  composes: panel from './panel.module.css';
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.spacingTitle {
+  composes: cardTitle from './panel.module.css';
+  margin-bottom: 8px;
+}
+
+.step {
+  display: grid;
+  grid-template-columns: 44px 40px minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+}
+
+.stepToken {
+  color: var(--ash);
+}
+
+/* Its width is the step's value in px, set inline. */
+.bar {
+  height: 10px;
+  background: var(--rl-accent);
+}
+
+.barWithUse {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.stepUse {
+  color: var(--smoke);
+}
+
+/* ---- Radius and elevation ---- */
+.radii {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px 12px;
+}
+
+.radius {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Content-box, as designed: 64px plus the two 1.5px borders. */
+.shape {
+  height: 64px;
+  border: 1.5px solid var(--line-specimen);
+}
+
+/* One class per step id (see radius in content/system.ts). */
+.xs {
+  border-radius: var(--r-xs);
+}
+
+.sm {
+  border-radius: var(--r-sm);
+}
+
+.md {
+  border-radius: var(--r-md);
+}
+
+.lg {
+  border-radius: var(--r-lg);
+}
+
+.pill {
+  border-radius: var(--r-pill);
+}
+
+/* The sixth specimen is the shadow, shown on a small device-frame block with no outline. */
+.lift {
+  border: 0;
+  border-radius: var(--r-stage);
+  background: var(--bezel);
+  box-shadow: var(--lift-sm);
+}
+
+.radiusLabel {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--ash);
+}
+
+.radiusUse {
+  color: var(--smoke);
+}
+
+.footnote {
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--line-subtle);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--smoke);
+}
+
+/* ---- Layout grid ---- */
+.diagram {
+  position: relative;
+  height: 200px;
+  border-radius: var(--r-sm);
+  background: var(--ink-950);
+  padding: 0 18px;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 6px;
+}
+
+.column {
+  background: var(--accent-12);
+}
+
+/* A bare dimension line across the diagram's left margin. */
+.margin {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 18px;
+  margin-top: -4px;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+}
+
+.fact {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.factLabel {
+  color: var(--smoke);
+}
+
+.note {
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--line-subtle);
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ash);
+}

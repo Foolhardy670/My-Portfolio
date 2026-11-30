@@ -1,0 +1,12 @@
+.work {
+  position: relative;
+  padding: var(--section-pad) 0;
+}
+
+/* Two across while each card can be at least 560px wide, one across below that. */
+.grid {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(560px, 100%), 1fr));
+  gap: 24px;
+}

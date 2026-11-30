@@ -1,0 +1,36 @@
+.tag {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  background: var(--rl-accent);
+  color: var(--on-accent);
+}
+
+.default {
+  font-size: 11px;
+  line-height: 1.2;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  padding: 4px 7px;
+  border-radius: var(--r-xs);
+}
+
+.mini {
+  font-size: 9.5px;
+  line-height: 1.2;
+  white-space: nowrap;
+  padding: 2px 5px;
+  border-radius: var(--r-2xs);
+}
+
+.tight {
+  padding: 2px 4px;
+}
+
+.note {
+  font-size: 10px;
+  line-height: 1.35;
+  letter-spacing: 0.04em;
+  padding: 5px 8px;
+  border-radius: var(--r-xs);
+}

@@ -1,0 +1,55 @@
+.item {
+  position: relative; /* anchors the registration mark */
+  border-top: 1px solid var(--line-strong);
+  display: flex;
+  flex-direction: column;
+}
+
+.index {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--rl-accent);
+}
+
+.title {
+  margin: 0;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.body {
+  margin: 0;
+  line-height: 1.6;
+  color: var(--ash);
+}
+
+/* ---- md: the homepage ---- */
+.md {
+  padding-top: 28px;
+  gap: 14px;
+}
+
+.md .title {
+  font-size: 24px;
+  line-height: 1.15;
+}
+
+.md .body {
+  font-size: 16px;
+  text-wrap: pretty;
+}
+
+/* ---- sm: the design-system sheet. The title keeps the default line height, as designed. ---- */
+.sm {
+  padding-top: 24px;
+  gap: 12px;
+}
+
+.sm .title {
+  font-size: 22px;
+}
+
+.sm .body {
+  font-size: 15px;
+}

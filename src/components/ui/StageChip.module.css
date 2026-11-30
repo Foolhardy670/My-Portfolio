@@ -1,0 +1,38 @@
+.chip {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 10px;
+  border-radius: var(--r-pill);
+}
+
+/* Placement */
+.featured {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+}
+
+.card {
+  position: absolute;
+  z-index: 2;
+  top: 16px;
+  left: 16px;
+}
+
+/* Tone */
+.ink {
+  background: var(--fill-08);
+  color: var(--ash);
+}
+
+.dark {
+  background: var(--chip-ink);
+  color: var(--bone);
+}
+
+.tint {
+  background: var(--fill-10);
+  color: var(--bone);
+}

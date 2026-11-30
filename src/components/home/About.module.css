@@ -1,0 +1,162 @@
+.about {
+  position: relative;
+  padding: var(--section-pad) 0;
+}
+
+/* Portrait beside the text while each can be 440px wide, stacked below that. */
+.columns {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr));
+  gap: 48px 64px;
+  align-items: start;
+}
+
+/* ---- Portrait placeholder ---- */
+.portrait {
+  /* Brings the four registration marks 20px inside the frame. See Crosshair. */
+  --cross-offset: 20px;
+  margin: 0;
+  position: relative;
+  aspect-ratio: 4 / 5;
+  box-sizing: border-box;
+  border-radius: var(--r-md);
+  border: 1px solid var(--line-subtle);
+  background-color: var(--ink-900);
+  background-image: radial-gradient(var(--dot-soft) 1px, transparent 1.3px);
+  background-size: var(--dot-size);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.monogram {
+  font-stretch: 125%;
+  font-weight: 800;
+  font-size: clamp(96px, 12vw, 180px);
+  letter-spacing: -0.06em;
+  line-height: 1;
+  color: var(--monogram);
+}
+
+.caption {
+  position: absolute;
+  left: 44px;
+  right: 44px;
+  bottom: 18px;
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--smoke);
+}
+
+/* ---- Text column ---- */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.title {
+  margin: 0;
+  font-stretch: 125%;
+  font-weight: 800;
+  font-size: clamp(40px, 5.4vw, 80px);
+  line-height: 0.9;
+  letter-spacing: -0.045em;
+  text-transform: uppercase;
+}
+
+.line {
+  display: block;
+}
+
+.period {
+  color: var(--rl-accent);
+}
+
+.bio {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.lede {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  color: var(--bone);
+  text-wrap: pretty;
+}
+
+.paragraph {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--ash);
+  text-wrap: pretty;
+}
+
+/* ---- Toolkit ---- */
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.groupLabel {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--smoke);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ---- Education ---- */
+.education {
+  padding-top: 24px;
+  border-top: 1px solid var(--line-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px 32px;
+}
+
+.school {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.schoolName {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.degree {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ash);
+}
+
+/* The top padding drops the date level with the school name, past the label. */
+.when {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--ash);
+  padding-top: 22px;
+}

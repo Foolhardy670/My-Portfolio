@@ -1,0 +1,72 @@
+/*
+ * The title sits on its own row with the intro under it, at every width.
+ *
+ * The design sets them side by side in two columns (1.4fr and 1fr, with the
+ * intro at full column width). "Redline." is 1018px wide in a 719px column
+ * there, so it runs across the gap and covers the start of each line of the
+ * intro. Stacking them is a deliberate change from the reference; see
+ * DESIGN_AUDIT.md, section 20.
+ */
+.title {
+  margin-top: 56px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 64px;
+  align-items: end;
+}
+
+.name {
+  position: relative;
+  margin: 0;
+  font-stretch: 125%;
+  font-weight: 800;
+  /* 180px in the design. 12.5vw is 180 / 14.4, so it lands on 180 at 1440. */
+  font-size: clamp(44px, 12.5vw, 180px);
+  line-height: 0.84;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+}
+
+/* The box the dimension line measures: the word itself, not the column. */
+.word {
+  position: relative;
+  display: inline-block;
+}
+
+.period {
+  color: var(--rl-accent);
+}
+
+/* Hangs 18px under the word and stops 0.1em short of its right edge, as designed. */
+.measure {
+  position: absolute;
+  left: 0;
+  right: 0.1em;
+  top: 100%;
+  margin-top: 18px;
+}
+
+.intro {
+  margin: 0 0 8px;
+  max-width: 560px;
+  font-size: 21px;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  color: var(--ash);
+  text-wrap: pretty;
+}
+
+.lead {
+  color: var(--bone);
+}
+
+/* With the dimension line hidden there is nothing in the gap, so it closes up. */
+@media (max-width: 760px) {
+  .title {
+    gap: 32px;
+  }
+
+  .intro {
+    font-size: 18px;
+  }
+}

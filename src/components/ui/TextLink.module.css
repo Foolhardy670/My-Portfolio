@@ -1,0 +1,51 @@
+.link {
+  display: inline-flex;
+  align-items: center;
+  color: var(--bone);
+  text-decoration: none;
+  font-weight: 500;
+  /* These fades stay on under reduced motion, as they do in the design reference. */
+  transition:
+    color var(--dur-fast),
+    border-color var(--dur-fast);
+}
+
+.default {
+  gap: 6px;
+  min-height: 44px;
+  font-size: 15px;
+  border-bottom: 1px solid transparent;
+}
+
+.display {
+  position: relative;
+  gap: 16px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--rl-accent);
+  font-size: clamp(22px, 3vw, 40px);
+  letter-spacing: -0.02em;
+}
+
+/*
+ * The display link is only 40px tall below about 980px wide. This invisible
+ * layer brings its hit area up to 44px without moving anything.
+ */
+.display::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 100%;
+  min-height: 44px;
+  transform: translateY(-50%);
+}
+
+.underline {
+  border-bottom-color: var(--bone);
+}
+
+.link:hover {
+  color: var(--white);
+  border-color: var(--bone);
+}

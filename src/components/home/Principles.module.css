@@ -1,0 +1,15 @@
+.principles {
+  position: relative;
+  padding: var(--section-pad) 0;
+  background: var(--ink-910);
+  border-top: 1px solid var(--line-nav);
+  border-bottom: 1px solid var(--line-nav);
+}
+
+/* Four across on a wide screen, then two, then one. */
+.grid {
+  margin-top: 64px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+  gap: 48px 32px;
+}

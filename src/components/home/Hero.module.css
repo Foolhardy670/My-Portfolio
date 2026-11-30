@@ -1,0 +1,168 @@
+.hero {
+  position: relative;
+}
+
+.inner {
+  position: relative;
+  padding-top: clamp(40px, 6vw, 88px);
+  padding-bottom: clamp(56px, 7vw, 96px);
+}
+
+/* ---- Meta row ---- */
+.meta {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px 24px;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--smoke);
+}
+
+.metaIndex {
+  color: var(--rl-accent);
+}
+
+/* ---- Name ---- */
+.name {
+  position: relative;
+  margin: clamp(36px, 5vw, 72px) 0 0;
+  font-stretch: 125%;
+  font-weight: 800;
+  font-size: clamp(52px, 11.2vw, 164px);
+  line-height: 0.86;
+  letter-spacing: -0.045em;
+  text-transform: uppercase;
+  color: var(--bone);
+}
+
+.line {
+  display: block;
+}
+
+.word {
+  position: relative;
+  display: inline-block;
+}
+
+.period {
+  color: var(--rl-accent);
+}
+
+/*
+ * Annotations on the name. Offsets are in em of the h1's own font size, so
+ * they scale with the headline. The marks do not reset font-size for that
+ * reason.
+ */
+
+/* Cap height, to the right of the first line. */
+.capHeight {
+  position: absolute;
+  left: 100%;
+  top: 0.07em;
+  height: 0.69em;
+  margin-left: 0.14em;
+}
+
+/* Width of the second line, under it. Stops 0.12em short to end at the period's ink. */
+.nameWidth {
+  position: absolute;
+  left: 0;
+  right: 0.12em;
+  top: 100%;
+  margin-top: 14px;
+}
+
+/* The designer's cursor, after the period. */
+.cursor {
+  position: absolute;
+  left: 100%;
+  top: 0.46em;
+  margin-left: 0.1em;
+}
+
+/* ---- Statement, intro, actions ---- */
+.pitch {
+  position: relative;
+  margin-top: 96px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr));
+  gap: 40px 64px;
+  align-items: end;
+}
+
+/* Measures the 96px gap above the row, at its right edge. */
+.rhythm {
+  position: absolute;
+  right: 0;
+  top: -96px;
+  height: 96px;
+}
+
+.statement {
+  margin: 0;
+  font-size: clamp(28px, 3.3vw, 46px);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: var(--bone);
+  text-wrap: balance;
+}
+
+.statementRest {
+  color: var(--smoke);
+}
+
+.introColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.intro {
+  margin: 0;
+  max-width: 48ch;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--ash);
+  text-wrap: pretty;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* ---- Facts ---- */
+.facts {
+  position: relative;
+  margin-top: 72px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 0 24px;
+  border-top: 1px solid var(--line-subtle);
+}
+
+.fact {
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.factLabel {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--smoke);
+}
+
+.factValue {
+  font-size: 16px;
+  line-height: 1.45;
+}

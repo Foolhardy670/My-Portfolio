@@ -1,0 +1,27 @@
+.bezel {
+  box-sizing: border-box;
+  padding: 8px;
+  border-radius: var(--r-bezel);
+  background: var(--bezel);
+}
+
+.lg {
+  width: 276px;
+  height: 580px;
+  box-shadow: var(--lift);
+}
+
+.md {
+  width: 264px;
+  height: 560px;
+  box-shadow: var(--lift-deep);
+}
+
+.screen {
+  height: 100%;
+  box-sizing: border-box;
+  border-radius: var(--r-screen);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

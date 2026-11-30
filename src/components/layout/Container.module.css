@@ -1,0 +1,7 @@
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding-left: var(--gutter-page);
+  padding-right: var(--gutter-page);
+}

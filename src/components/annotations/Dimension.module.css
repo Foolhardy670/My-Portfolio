@@ -1,0 +1,49 @@
+/*
+ * Annotations inside the hero h1 inherit its expanded, tightly tracked caps.
+ * These three resets undo that; everywhere else they change nothing.
+ * Font size is deliberately NOT reset: the hero offsets are in em so they
+ * scale with the headline's clamp().
+ */
+.reset {
+  font-stretch: 100%;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.vertical {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.verticalLine {
+  width: 9px;
+  height: 100%;
+  box-sizing: border-box;
+  border-top: 1px solid var(--rl-accent);
+  border-bottom: 1px solid var(--rl-accent);
+  background: linear-gradient(var(--rl-accent), var(--rl-accent)) center / 1px 100% no-repeat;
+}
+
+.horizontal {
+  display: block;
+  height: 9px;
+  box-sizing: border-box;
+  border-left: 1px solid var(--rl-accent);
+  border-right: 1px solid var(--rl-accent);
+  background: linear-gradient(var(--rl-accent), var(--rl-accent)) center / 100% 1px no-repeat;
+}
+
+.tagCenter {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.tagAbove {
+  position: absolute;
+  left: 50%;
+  bottom: 12px;
+  transform: translateX(-50%);
+}

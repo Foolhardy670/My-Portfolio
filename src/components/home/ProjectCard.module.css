@@ -1,0 +1,77 @@
+.card {
+  composes: card from './card.module.css';
+  display: flex;
+  flex-direction: column;
+}
+
+/* The media well. Its background comes from the project's preview. */
+.stage {
+  margin: 0;
+  position: relative;
+  height: 400px;
+  overflow: hidden;
+}
+
+.body {
+  padding: 28px 32px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
+
+.eyebrow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.index {
+  color: var(--rl-accent);
+}
+
+.kind {
+  color: var(--smoke);
+}
+
+.title {
+  margin: 0;
+  font-stretch: 125%;
+  font-weight: 800;
+  font-size: 40px;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+}
+
+.description {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ash);
+  text-wrap: pretty;
+}
+
+/* Pushed to the bottom so footers line up across a row of unequal descriptions. */
+.footer {
+  margin-top: auto;
+  padding-top: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line-subtle);
+}
+
+.stack {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  color: var(--smoke);
+}

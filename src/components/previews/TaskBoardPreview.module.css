@@ -1,0 +1,221 @@
+/* Task Manager's own palette. Literal on purpose: these are not Redline tokens. */
+
+.stage {
+  background: #E9E6F2;
+}
+
+.window {
+  composes: window from './window.module.css';
+  background: #FFFFFF;
+  color: #1B1A22;
+  box-shadow: 0 40px 80px -30px rgba(40,30,90,0.4), 0 0 0 1px rgba(27,26,34,0.08);
+}
+
+/* ---- Header ---- */
+.header {
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #EEEDF3;
+}
+
+.heading {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.summary {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: #6B6878;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatars {
+  display: flex;
+}
+
+/* Content-box: 24px plus a 2px white ring, 28px across. */
+.avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.avatarStacked {
+  margin-left: -8px;
+}
+
+.avatarOwner {
+  background: #5B4BFF;
+  color: #FFFFFF;
+}
+
+.avatarMate {
+  background: #FFB86B;
+  color: #3A2200;
+}
+
+.avatarMore {
+  background: #ECEAF4;
+  color: #4A4757;
+}
+
+.newTask {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #5B4BFF;
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ---- Board ---- */
+.board {
+  padding: 16px 20px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.column {
+  border-radius: 12px;
+  background: #F6F5FA;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.columnHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2px 2px 4px;
+}
+
+.columnName {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.columnCount {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: #6B6878;
+}
+
+.card {
+  background: #FFFFFF;
+  border: 1px solid #E6E4EE;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* The task being worked on: a violet edge and a soft glow. */
+.cardActive {
+  border-color: #C9C2FF;
+  box-shadow: 0 6px 16px -8px rgba(91,75,255,0.45);
+}
+
+/* A finished task: a tick beside the text instead of a tag under it. */
+.cardDone {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.cardText {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.cardCode {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.cardFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.assignee {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #5B4BFF;
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 7.5px;
+  font-weight: 600;
+}
+
+.check {
+  flex: none;
+  margin-top: 1px;
+}
+
+.doneText {
+  font-size: 12px;
+  line-height: 1.35;
+  color: #6B6878;
+}
+
+/* ---- Area tags ---- */
+.tag {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  padding: 3px 6px;
+  border-radius: 4px;
+}
+
+/* A tag on its own line hugs the left instead of stretching. */
+.tagAlone {
+  align-self: flex-start;
+}
+
+.tagUx {
+  background: #EDE9FF;
+  color: #4B3BD6;
+}
+
+.tagFrontend {
+  background: #E3F4EC;
+  color: #17734F;
+}
+
+.tagApi {
+  background: #FFF0E0;
+  color: #9A4D00;
+}

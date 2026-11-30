@@ -1,0 +1,28 @@
+.mark {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  background:
+    linear-gradient(var(--rl-accent), var(--rl-accent)) center / 1px 100% no-repeat,
+    linear-gradient(var(--rl-accent), var(--rl-accent)) center / 100% 1px no-repeat;
+}
+
+.tl {
+  top: var(--cross-offset, -7px);
+  left: var(--cross-offset, -7px);
+}
+
+.tr {
+  top: var(--cross-offset, -7px);
+  right: var(--cross-offset, -7px);
+}
+
+.bl {
+  bottom: var(--cross-offset, -7px);
+  left: var(--cross-offset, -7px);
+}
+
+.br {
+  bottom: var(--cross-offset, -7px);
+  right: var(--cross-offset, -7px);
+}
