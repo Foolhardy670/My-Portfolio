@@ -29,7 +29,7 @@ export function Nav() {
             <StatusDot size={7} />
             {nav.status}
           </span>
-          <Button variant="ghost" size="sm" href={links.resume}>
+          <Button variant="ghost" size="sm" href={links.resume} external>
             {nav.resume}
             <DownloadIcon size={15} />
           </Button>

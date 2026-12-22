@@ -12,7 +12,7 @@
   align-items: start;
 }
 
-/* ---- Portrait placeholder ---- */
+/* ---- Portrait ---- */
 .portrait {
   /* Brings the four registration marks 20px inside the frame. See Crosshair. */
   --cross-offset: 20px;
@@ -23,35 +23,47 @@
   border-radius: var(--r-md);
   border: 1px solid var(--line-subtle);
   background-color: var(--ink-900);
-  background-image: radial-gradient(var(--dot-soft) 1px, transparent 1.3px);
-  background-size: var(--dot-size);
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
 }
 
-.monogram {
-  font-stretch: 125%;
-  font-weight: 800;
-  font-size: clamp(96px, 12vw, 180px);
-  letter-spacing: -0.06em;
-  line-height: 1;
-  color: var(--monogram);
+.photo {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 22%;
+  filter: contrast(1.03) saturate(0.92);
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(11, 12, 14, 0.86) 0%,
+    rgba(11, 12, 14, 0.32) 22%,
+    rgba(11, 12, 14, 0) 48%
+  );
+  pointer-events: none;
 }
 
 .caption {
   position: absolute;
+  z-index: 1;
   left: 44px;
   right: 44px;
   bottom: 18px;
   display: flex;
   justify-content: space-between;
+  gap: 12px;
   font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--smoke);
+  color: var(--bone);
 }
 
 /* ---- Text column ---- */
@@ -98,6 +110,68 @@
   margin: 0;
   font-size: 17px;
   line-height: 1.65;
+  color: var(--ash);
+  text-wrap: pretty;
+}
+
+/* ---- Experience ---- */
+.experience {
+  padding-top: 24px;
+  border-top: 1px solid var(--line-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.experienceList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.experienceItem {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.experienceHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px 24px;
+}
+
+.experienceRole {
+  display: block;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--bone);
+}
+
+.experienceOrg {
+  display: block;
+  margin-top: 2px;
+  font-size: 14px;
+  color: var(--ash);
+}
+
+.experienceWhen {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  color: var(--smoke);
+}
+
+.experienceSummary {
+  margin: 2px 0 0;
+  font-size: 14.5px;
+  line-height: 1.55;
   color: var(--ash);
   text-wrap: pretty;
 }

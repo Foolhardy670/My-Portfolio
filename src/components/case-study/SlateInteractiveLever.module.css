@@ -1,0 +1,257 @@
+.wrap {
+  margin-top: 32px;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--line-strong);
+  background: var(--ink-900);
+  padding: clamp(24px, 3.5vw, 44px);
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 20px 32px;
+}
+
+.kicker {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--rl-accent);
+}
+
+.title {
+  margin: 10px 0 0;
+  font-size: clamp(24px, 2.8vw, 32px);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: var(--bone);
+}
+
+.sub {
+  margin: 10px 0 0;
+  max-width: 58ch;
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: var(--ash);
+  text-wrap: pretty;
+}
+
+.presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.presetBtn {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--line-control);
+  background: transparent;
+  color: var(--ash);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color var(--dur-fast), color var(--dur-fast), background-color var(--dur-fast);
+}
+
+.presetBtn:hover {
+  border-color: var(--bone);
+  color: var(--bone);
+}
+
+.presetActive {
+  background: var(--bone);
+  border-color: var(--bone);
+  color: var(--ink-950);
+  font-weight: 500;
+}
+
+.presetActive:hover {
+  color: var(--ink-950);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+  gap: 32px 40px;
+  align-items: center;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.control {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.controlRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.controlLabel {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--smoke);
+}
+
+.controlValue {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--bone);
+  font-variant-numeric: tabular-nums;
+}
+
+.controlHighlight {
+  color: var(--mint);
+}
+
+.range {
+  width: 100%;
+  height: 36px;
+  margin: 0;
+  accent-color: var(--rl-accent);
+  cursor: pointer;
+}
+
+.rangeHints {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--smoke);
+}
+
+/* Live Vellum-inspired output screen */
+.preview {
+  display: flex;
+  justify-content: center;
+}
+
+.vellumCard {
+  width: 100%;
+  border-radius: 22px;
+  padding: 24px;
+  box-sizing: border-box;
+  background: linear-gradient(155deg, #F6F6F8 0%, #EFEAF8 52%, #F6F6F8 100%);
+  color: #14151A;
+  box-shadow: 0 32px 64px -28px rgba(0, 0, 0, 0.85), inset 0 0 0 1px rgba(255, 255, 255, 0.65);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.vellumTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.vellumEyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #545661;
+}
+
+.vellumPill {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(91, 63, 217, 0.12);
+  color: #462DB8;
+  font-weight: 500;
+}
+
+.vellumHero {
+  font-stretch: 125%;
+  font-weight: 800;
+  font-size: clamp(38px, 4.5vw, 52px);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  color: #14151A;
+}
+
+.vellumCaption {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: #4D4F5A;
+}
+
+.vellumWarning {
+  color: #462DB8;
+  font-weight: 500;
+}
+
+.metrics {
+  margin-top: 6px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.metricTile {
+  border-radius: 14px;
+  background: #FFFFFF;
+  box-shadow: 0 1px 2px rgba(20, 21, 26, 0.06);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.metricLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: #5C5E69;
+}
+
+.metricValue {
+  font-stretch: 125%;
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: -0.025em;
+  font-variant-numeric: tabular-nums;
+}
+
+.metricSub {
+  font-size: 11px;
+  color: #636672;
+}
+
+.iris {
+  color: #5B3FD9;
+}
+
+.mint {
+  color: #146E3F;
+}

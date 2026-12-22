@@ -118,3 +118,31 @@
   text-transform: uppercase;
   color: var(--ash);
 }
+
+/* Keep the phone header to a crisp two-row bar: [KCS] + Résumé above, 4 links below. */
+@media (max-width: 640px) {
+  .nav {
+    padding-top: 14px;
+    padding-bottom: 14px;
+    gap: 14px 16px;
+  }
+
+  .status {
+    display: none;
+  }
+
+  .links {
+    order: 3;
+    flex-basis: 100%;
+    justify-content: space-between;
+    gap: 12px 14px;
+  }
+
+  .link {
+    font-size: 14px;
+  }
+
+  .index {
+    display: none;
+  }
+}

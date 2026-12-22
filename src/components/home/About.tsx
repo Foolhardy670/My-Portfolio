@@ -1,4 +1,5 @@
 import { Fragment } from 'react'
+import portraitImg from '../../assets/portrait.jpg'
 import { about } from '../../content/site.ts'
 import { Crosshair } from '../annotations/Crosshair.tsx'
 import { Container } from '../layout/Container.tsx'
@@ -7,7 +8,7 @@ import { SectionLabel } from '../ui/SectionLabel.tsx'
 import styles from './About.module.css'
 
 /**
- * (03) About: a portrait frame beside the bio, the design and build
+ * (03) About: a portrait beside the bio, experience, the design and build
  * toolkits, and education.
  */
 export function About() {
@@ -19,16 +20,16 @@ export function About() {
       <Container>
         <SectionLabel {...about.label} />
         <div className={styles.columns}>
-          {/*
-            TODO: portrait. This is a placeholder frame. To use a real photo,
-            replace the monogram span with an <img> that fills the figure
-            (width and height 100%, object-fit: cover) and give it alt text.
-            The corner marks and the caption can stay on top or be removed.
-          */}
           <figure className={styles.portrait}>
-            <span aria-hidden="true" className={styles.monogram}>
-              {portrait.monogram}
-            </span>
+            <img
+              src={portraitImg}
+              alt={portrait.alt}
+              width={900}
+              height={1200}
+              decoding="async"
+              className={styles.photo}
+            />
+            <span aria-hidden="true" className={styles.scrim} />
             <Crosshair corner="tl" />
             <Crosshair corner="tr" />
             <Crosshair corner="bl" />
@@ -60,6 +61,24 @@ export function About() {
                   {paragraph}
                 </p>
               ))}
+            </div>
+
+            <div className={styles.experience}>
+              <span className={styles.groupLabel}>{about.experienceLabel}</span>
+              <ol className={styles.experienceList}>
+                {about.experience.map((item) => (
+                  <li key={`${item.org}-${item.when}`} className={styles.experienceItem}>
+                    <div className={styles.experienceHead}>
+                      <div>
+                        <span className={styles.experienceRole}>{item.role}</span>
+                        <span className={styles.experienceOrg}>{item.org}</span>
+                      </div>
+                      <span className={styles.experienceWhen}>{item.when}</span>
+                    </div>
+                    <p className={styles.experienceSummary}>{item.summary}</p>
+                  </li>
+                ))}
+              </ol>
             </div>
 
             {about.toolkit.map((group) => (

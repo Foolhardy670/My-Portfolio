@@ -134,6 +134,10 @@ button:focus-visible {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
   .rl-marquee,
   .rl-pulse {
     animation: none;

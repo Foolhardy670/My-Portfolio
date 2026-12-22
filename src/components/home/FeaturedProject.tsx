@@ -38,9 +38,13 @@ export function FeaturedProject() {
         </dl>
 
         <div className={styles.actions}>
-          <Button variant="primary" gap={10} href={slate.action.href} external>
+          <Button variant="primary" gap={10} href={slate.action.href}>
             {slate.action.label}
             <ArrowUpRightIcon size={15} strokeWidth={2.2} />
+          </Button>
+          <Button variant="ghost" gap={10} href={slate.secondaryAction.href} external>
+            {slate.secondaryAction.label}
+            <ArrowUpRightIcon size={15} strokeWidth={2} />
           </Button>
         </div>
       </div>

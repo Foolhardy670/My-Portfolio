@@ -1,4 +1,5 @@
 import type { ComponentProps, ReactNode } from 'react'
+import { Link } from 'react-router-dom'
 import { cx } from '../../lib/cx.ts'
 import styles from './Button.module.css'
 
@@ -50,10 +51,18 @@ export function Button(props: ButtonProps) {
   )
 
   if (rest.href !== undefined) {
-    const { external, ...anchor } = rest
+    const { external, href, ...anchor } = rest
+    if (!external && href.startsWith('/') && !href.endsWith('.pdf')) {
+      return (
+        <Link {...anchor} to={href} className={classes}>
+          {children}
+        </Link>
+      )
+    }
     return (
       <a
         {...anchor}
+        href={href}
         className={classes}
         target={external ? '_blank' : undefined}
         rel={external ? 'noopener' : undefined}

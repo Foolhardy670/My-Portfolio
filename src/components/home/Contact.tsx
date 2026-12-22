@@ -32,7 +32,7 @@ export function Contact() {
                 <ArrowUpRightIcon size={14} />
               </Button>
             ))}
-            <Button variant="primary" href={resume.href}>
+            <Button variant="primary" href={resume.href} external>
               {resume.label}
               <DownloadIcon size={15} strokeWidth={2.2} />
             </Button>

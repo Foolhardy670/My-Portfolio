@@ -32,7 +32,7 @@
   margin: clamp(36px, 5vw, 72px) 0 0;
   font-stretch: 125%;
   font-weight: 800;
-  font-size: clamp(52px, 11.2vw, 164px);
+  font-size: clamp(36px, 11.2vw, 164px);
   line-height: 0.86;
   letter-spacing: -0.045em;
   text-transform: uppercase;

@@ -8,7 +8,9 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/prerender.mjs",
+    "build:og": "node scripts/generate-og.mjs",
+    "build:resume": "node scripts/build-resume.mjs",
     "preview": "vite preview",
     "compare": "npm run build && node scripts/compare.mjs",
     "compare:dom": "npm run build && node scripts/dom-diff.mjs",

@@ -1,14 +1,11 @@
 /**
- * All site copy and project data, verbatim from design-reference/.
- * Copy is final: keep the typographic apostrophes (’), em dashes (—),
- * middle dots (·) and the − minus sign exactly as written.
+ * All site copy and project data.
+ * Keep the typographic apostrophes (’), em dashes (—), middle dots (·)
+ * and the − minus sign consistent throughout.
  *
- * Sections appear below in page order.
- *
- * The text drawn inside the project mock-ups (balances, task names and so
- * on) is not here. Those are illustrations, hidden from assistive tech, and
- * their text lives with the drawing in src/components/previews. What a
- * screen reader hears instead is each project's `caption` below.
+ * The text drawn inside the project mock-ups is illustrative and hidden
+ * from assistive tech; each project's `caption` provides the accessible
+ * description.
  */
 
 export const site = {
@@ -18,22 +15,32 @@ export const site = {
   /** The letters of the [KCS] mark. */
   monogram: 'KCS',
   description:
-    'UI/UX designer and front-end engineer in Salt Lake City. I take products from first sketch to production — research, interaction design, design systems and the code that ships them.',
+    'Product designer and design engineer in Salt Lake City. I take web and mobile products from research and design systems to production code — 2 apps shipped to the App Store.',
 } as const
 
 export interface PageMeta {
   path: string
   title: string
+  description?: string
 }
 
 export const pages = {
   home: {
     path: '/',
-    title: 'Christian Simpore — UI/UX Designer & Front-end Engineer',
+    title: 'Christian Simpore — Product Designer & Design Engineer',
+    description: site.description,
   },
   system: {
     path: '/system',
-    title: 'Redline — Design system',
+    title: 'Redline — Design system · Christian Simpore',
+    description:
+      'Redline v1.0: tokens, WCAG AA/AAA contrast ratios, variable typography, 4-point spacing, component states and reduced-motion rules by Christian Simpore.',
+  },
+  slate: {
+    path: '/work/slate',
+    title: 'SLATE Case Study — Christian Simpore',
+    description:
+      'How I designed, built and shipped SLATE for iOS: 23 features cut, onboarding reduced from 29 taps to 4, 8 visual system versions, and 316 automated WCAG contrast checks.',
   },
 } as const satisfies Record<string, PageMeta>
 
@@ -43,10 +50,8 @@ export const links = {
   linkedin: 'https://www.linkedin.com/in/christian-simpore-b7b38025b/',
   github: 'https://github.com/Foolhardy670',
   slate: 'https://withslate.co',
-  fitfuel: 'https://github.com/Foolhardy670/fitfuel',
-  budgetTracker: 'https://github.com/Foolhardy670/budget_tracker',
-  taskManager: 'https://github.com/Foolhardy670/mycrudapp',
   lumin: 'https://www.meetlumin.app/',
+  system: '/system',
 } as const
 
 /* ------------------------------------------------------------------ Nav */
@@ -63,7 +68,7 @@ export const nav = {
     { index: '03', label: 'About', href: '#about' },
     { index: '04', label: 'Contact', href: '#contact' },
   ],
-  status: 'Open to UI/UX roles',
+  status: 'Open to Product Design roles',
   resume: 'Résumé',
 } as const
 
@@ -73,7 +78,7 @@ export const hero = {
   meta: {
     index: '(00)',
     edition: 'Portfolio — 2026',
-    role: 'UI/UX Designer · Front-end Engineer',
+    role: 'Product Designer · Design Engineer',
     location: 'Salt Lake City, Utah',
   },
   /** The two lines of the h1. The second gets the Redline period. */
@@ -96,10 +101,10 @@ export const hero = {
     contact: { label: 'Get in touch', href: '#contact' },
   },
   facts: [
-    { label: 'Now', value: 'Designing & shipping SLATE for iOS' },
+    { label: 'Now', value: 'Designing & shipping SLATE & Lumin for iOS' },
     { label: 'Education', value: 'B.S. Web & User Experience, Weber State ’25' },
-    { label: 'Focus', value: 'Product design · Design systems · Accessibility' },
-    { label: 'Builds in', value: 'React · SwiftUI · Supabase' },
+    { label: 'Focus', value: 'Product design · Design systems · UX research' },
+    { label: 'Builds in', value: 'React · TypeScript · SwiftUI · Supabase' },
   ],
 } as const
 
@@ -113,19 +118,19 @@ export const marquee = [
   'UX research',
   'Prototyping',
   'Accessibility',
-  'React',
+  'React & TypeScript',
   'SwiftUI',
-  'Front-end engineering',
+  'Design engineering',
 ] as const
 
 /* ----------------------------------------------------------------- Work */
 
 export const work = {
-  label: { index: '(01)', label: 'Work', meta: '05 projects' },
+  label: { index: '(01)', label: 'Work', meta: '03 projects' },
   /** Lines of the h2. The last gets the Redline period. */
   title: ['Selected', 'work'],
   intro:
-    'Two apps live on the App Store and three full-stack builds — each a real problem, real code and an interface I can defend line by line.',
+    'Two apps live on the App Store and a documented WCAG-verified design system — real products, real constraints and code I can defend line by line.',
 } as const
 
 /** 01, the featured project. */
@@ -135,14 +140,15 @@ export const slate = {
   title: 'SLATE',
   lede: 'A credit card payoff app where the bank is the villain — and you’re the hero.',
   description:
-    'I designed and built SLATE solo: research, brand, interface and code. Three original engines — True Cost, Cashback Illusion and Interest Reality — turn APR math into plain, shame-free decisions.',
+    'Designed and engineered solo across 4 design-system iterations and a full v1.3 redesign. Three decision engines — True Cost, Cashback Illusion and Interest Reality — plus Plaid/PDF onboarding and an 80/20 deterministic-AI coach turn APR math into plain, shame-free choices.',
   facts: [
     { term: 'Role', detail: 'Founder · Product designer · Sole engineer' },
-    { term: 'Platform', detail: 'iOS · SwiftUI' },
+    { term: 'Platform', detail: 'iOS · SwiftUI · Web (Next.js)' },
     { term: 'Stack', detail: 'Supabase, Plaid, RevenueCat, Claude API' },
-    { term: 'Timeline', detail: '2025 — now' },
+    { term: 'Timeline', detail: '2025 — present' },
   ],
-  action: { label: 'Visit withslate.co', href: links.slate },
+  action: { label: 'Read case study', href: '/work/slate' },
+  secondaryAction: { label: 'Visit withslate.co', href: links.slate },
   chip: 'Shipped · iOS',
   /** Read by screen readers in place of the two phone mock-ups. */
   caption:
@@ -153,7 +159,7 @@ export const slate = {
   },
 } as const
 
-export type ProjectId = 'fitfuel' | 'budget' | 'tasks' | 'lumin'
+export type ProjectId = 'lumin' | 'redline'
 
 export interface Project {
   id: ProjectId
@@ -169,66 +175,45 @@ export interface Project {
    * `name` is the accessible name, for a label that does not say where the
    * link goes on its own. It must start with the label.
    */
-  link: { label: string; name?: string; href: string }
+  link: { label: string; name?: string; href: string; external?: boolean }
   /** The small label in the corner of the stage. */
   chip: string
   /** Read by screen readers in place of the mock-up. */
   caption: string
 }
 
-/** 02 to 05, in display order. */
+/** 02 and 03, in display order. */
 export const projects: readonly Project[] = [
   {
-    id: 'fitfuel',
-    index: '02',
-    kind: 'Web app · React',
-    title: 'FitFuel',
-    description:
-      'A nutrition and fitness tracker that reads like a training partner, not a calorie cop — daily targets, macros and meals at a glance.',
-    stack: 'React · JavaScript · Sass · HTML/CSS',
-    link: { label: 'GitHub', name: 'GitHub, FitFuel', href: links.fitfuel },
-    chip: 'UI refresh · 2026',
-    caption:
-      'FitFuel dashboard: a daily calorie ring, macro progress bars and a list of today’s meals.',
-  },
-  {
-    id: 'budget',
-    index: '03',
-    kind: 'Web app · Django',
-    title: 'Budget Tracker',
-    description:
-      'A personal finance app for logging income and expenses, sorting every transaction into a category and seeing the month at a glance.',
-    stack: 'Python · Django · HTML/CSS',
-    link: { label: 'GitHub', name: 'GitHub, Budget Tracker', href: links.budgetTracker },
-    chip: 'UI refresh · 2026',
-    caption:
-      'Budget Tracker dashboard: monthly income, spending and net totals, a six-month income versus spending chart and spending by category.',
-  },
-  {
-    id: 'tasks',
-    index: '04',
-    kind: 'Full-stack · MERN',
-    title: 'Task Manager',
-    description:
-      'A full-stack CRUD app for creating, editing and closing out tasks — designed so the everyday actions take one click and never lose your place.',
-    stack: 'React · Node · Express · MongoDB',
-    link: { label: 'GitHub', name: 'GitHub, Task Manager', href: links.taskManager },
-    chip: 'UI refresh · 2026',
-    caption:
-      'Task Manager board with To do, In progress and Done columns of task cards, each tagged by area.',
-  },
-  {
     id: 'lumin',
-    index: '05',
+    index: '02',
     kind: 'iOS app · React Native',
     title: 'Lumin',
     description:
-      'A quiet devotional app — four daily moments, a private prayer space and the full Bible. No streaks, no counts, nothing measured, so it’s easy to come back to, even after months away.',
+      'A quiet devotional app — four daily moments, a private prayer space and an offline Bible reader. Eliminated streaks and guilt notifications based on intrinsic-motivation research, plus a consent-first AI flow built for Apple Guidelines 5.1.1 & 5.1.2.',
     stack: 'React Native · Expo · Supabase · RevenueCat',
-    link: { label: 'meetlumin.app', href: links.lumin },
+    link: { label: 'meetlumin.app', href: links.lumin, external: true },
     chip: 'Shipped · iOS',
     caption:
       'Lumin on iPhone: the Today screen with a morning verse and the four daily moments — Morning Anchor, Midday, Evening Reflection and Night — shown without streaks or counts.',
+  },
+  {
+    id: 'redline',
+    index: '03',
+    kind: 'Design system · Web',
+    title: 'Redline System',
+    description:
+      'A precision token-based design system built for this portfolio — WCAG AA/AAA contrast ratios, variable typography, a 4-point spacing scale, 44px focus-verified controls and reduced-motion rules documented live in code.',
+    stack: 'React · TypeScript · CSS Modules · WCAG AAA',
+    link: {
+      label: 'Explore system',
+      name: 'Explore system, Redline design system',
+      href: links.system,
+      external: false,
+    },
+    chip: 'Live spec · v1.0',
+    caption:
+      'Redline design system specimen showing color tokens with WCAG contrast ratios, Archivo Expanded type scale, 4-point spacing tokens and accessible button states.',
   },
 ]
 
@@ -265,44 +250,80 @@ export const principles = {
 
 /* ---------------------------------------------------------------- About */
 
+export interface ExperienceItem {
+  role: string
+  org: string
+  when: string
+  summary: string
+}
+
 export const about = {
-  label: { index: '(03)', label: 'About', meta: 'Toolkit & education' },
-  /** The portrait is a placeholder until a real photo is supplied. */
-  portrait: { monogram: 'KCS', caption: '[ Portrait ]', ratio: '4 : 5' },
+  label: { index: '(03)', label: 'About', meta: 'Experience, toolkit & education' },
+  portrait: {
+    alt: 'Portrait of Kontey Christian Simpore',
+    caption: 'Kontey Christian Simpore',
+    ratio: '4 : 5',
+  },
   /** Lines of the h2. The last gets the Redline period. */
   title: ['A designer', 'who ships'],
-  lede: 'I’m Christian Simpore — a UI/UX designer who writes the code too.',
+  lede: 'I’m Kontey Christian Simpore — a product designer who builds in production code.',
   paragraphs: [
-    'I studied Web & User Experience at Weber State University, then founded Slate Financial and built SLATE end to end: the research, the brand, the interface, the SwiftUI app, the backend and the App Store launch.',
-    'I’m drawn to products people feel anxious about — money, health, time — where the job is to make the next step feel obvious and safe. I’m looking for a product team that sweats the details and ships.',
+    'After graduating in Web & User Experience from Weber State University and shipping responsive web redesigns across two internships, I founded Slate Financial and built SLATE and Lumin end to end: research, brand, design systems, SwiftUI & React Native apps, backend and App Store launches.',
+    'I’m drawn to products people feel anxious about — money, health, daily focus — where the job is to make the next step feel obvious and safe. I’m looking for a product team that sweats the details and ships.',
   ],
+  experienceLabel: 'Experience',
+  experience: [
+    {
+      role: 'Founder, Product Designer & Engineer',
+      org: 'Slate Financial (SLATE & Lumin)',
+      when: '2025 — Present',
+      summary:
+        'Designed, engineered and launched 2 live iOS apps on the App Store across SwiftUI, React Native, Next.js and Supabase.',
+    },
+    {
+      role: 'Web Developer Intern',
+      org: 'Rising Up Together · Salt Lake City, UT',
+      when: 'May — Aug 2024',
+      summary:
+        'Redesigned responsive site visuals and navigation with cross-functional teams — lifting average session duration by 35% and search traffic by 20%.',
+    },
+    {
+      role: 'UI/UX & Web Developer Intern',
+      org: 'Wikicharities (JONI) · Ogden, UT',
+      when: 'Jan — Apr 2024',
+      summary:
+        'Led 3 cross-functional design initiatives and restructured site IA — raising user engagement by 25% and organic search visibility by 30%.',
+    },
+  ] as readonly ExperienceItem[],
   toolkit: [
     {
       label: 'Design',
       items: [
+        'Product design',
         'UX research',
+        'Usability testing',
         'Information architecture',
         'Interaction design',
         'Prototyping',
         'Design systems',
         'Accessibility (WCAG)',
-        'Brand & visual design',
         'UX writing',
+        'Figma',
       ],
     },
     {
       label: 'Build',
       items: [
-        'HTML & CSS',
-        'JavaScript',
         'React',
+        'TypeScript',
+        'Next.js',
         'SwiftUI',
-        'Sass',
-        'Bootstrap',
+        'React Native',
+        'HTML & CSS',
+        'Tailwind CSS',
         'Node & Express',
         'Python & Django',
-        'SQL & Postgres',
-        'MongoDB',
+        'PostgreSQL',
         'Supabase',
       ],
     },
@@ -326,8 +347,9 @@ export const contact = {
     { label: 'LinkedIn', href: links.linkedin },
     { label: 'GitHub', href: links.github },
   ],
-  resume: { label: 'Download résumé', href: links.resume },
-  availability: 'Open to UI/UX, product design and front-end roles · Salt Lake City, Utah',
+  resume: { label: 'View résumé', href: links.resume },
+  availability:
+    'Open to Product Designer, UI/UX & Design Engineer roles · Salt Lake City, UT (Hybrid & Remote)',
 } as const
 
 /* --------------------------------------------------------------- Footer */

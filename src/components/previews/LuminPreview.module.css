@@ -19,6 +19,7 @@
 
 .noteLeader {
   width: 28px;
+  flex-shrink: 0;
   height: 1px;
   background: var(--rl-accent);
 }
@@ -160,4 +161,20 @@
 .tabActive {
   font-weight: 600;
   color: #F1EDE4;
+}
+
+/* At 1200-1430px two-up cards narrow, so tuck the note cleanly inside the stage edge. */
+@media (max-width: 1430px) and (min-width: 1025px) {
+  .phone {
+    left: 38%;
+  }
+
+  .note {
+    left: calc(38% + 138px);
+    right: 16px;
+  }
+
+  .noteLeader {
+    width: 16px;
+  }
 }

@@ -40,7 +40,11 @@ export function ProjectCard({ project, stageClassName, chip, children }: Project
         <p className={styles.description}>{project.description}</p>
         <div className={styles.footer}>
           <span className={styles.stack}>{project.stack}</span>
-          <TextLink href={project.link.href} aria-label={project.link.name} external>
+          <TextLink
+            href={project.link.href}
+            aria-label={project.link.name}
+            external={project.link.external ?? true}
+          >
             {project.link.label}
             <ArrowUpRightIcon size={14} />
           </TextLink>
